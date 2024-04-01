@@ -4,4 +4,5 @@ a) Verfügung betreffend Untersuchung, Überwachung und Sanierung belasteter Sta
 b) Verfügung betreffend Rückerstattung von Kosten für die notwendigen Untersuchungsmassnahmen gemäss Art. 32d Abs. 5 USG;
 c) Verfügung betreffend Sicherstellung der Kostendeckung nach Art. 32dbis Abs. 1 und 2 USG;
 d) Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32dbis Abs. 3 USG;
-e) Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken.
+e) Verfügung betreffend Auszahlung von Förderbeiträgen im Rahmen des Gebäudeprogramms bis zu 1500 Franken;
+f) Verfügungen betreffend Ausfallkosten nach Art. 32d Abs. 3 USG.
