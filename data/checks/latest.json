@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T08:37:23Z",
+ "generated": "2026-11-29T07:01:18Z",
  "latest": {
   "lexwork-zug|switzerland/zug/acts": {
-   "attempt": 3,
+   "attempt": 1,
    "audit": {
     "examples": [],
     "match_neither": 0,
@@ -14,20 +14,20 @@
    },
    "census": {
     "checked": 89,
-    "current": 616,
+    "current": 617,
     "gone": 0,
     "held": 618,
     "not_at_source": 56,
     "out_of_scope": 16,
-    "pending": 2,
+    "pending": 1,
     "repo": 618,
     "source_in_scope": 618
    },
-   "check_id": "ch-lexwork-zug-20261128T082504Z",
+   "check_id": "ch-lexwork-zug-20261129T064810Z",
    "commits": null,
    "corpus": "switzerland/zug/acts",
    "error": null,
-   "finished": "2026-11-28T08:28:20Z",
+   "finished": "2026-11-29T06:52:19Z",
    "flags": [],
    "gap": 58,
    "note": "bgs.zg.ch: index of 690 acts (690 in force); held 618; 0 in force and in scope not held yet, 16 out of scope (land-use plans, concessions, directives, forms: as the builder), 56 published only as PDF; 89 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -37,26 +37,25 @@
     "changed": [],
     "removed": []
    },
-   "requests": 184,
+   "requests": 232,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
-     "511.1",
-     "721.11"
+     "751.31"
     ],
     "removed": []
    },
    "snapshot": "690 entries, 690 in force (bgs.zg.ch)",
    "source": "lexwork-zug",
-   "started": "2026-11-28T08:25:04Z",
+   "started": "2026-11-29T06:48:10Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
-    "nothing_new": 2,
+    "nothing_new": 1,
     "parts": [],
     "pdf_only": 0,
     "re_read": 0,
@@ -71,7 +70,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 89,
-    "versions_checked": 190,
+    "versions_checked": 230,
     "versions_differ": 0
    }
   }
