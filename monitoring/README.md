@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Zug: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 06:58 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 173 Adressen gelesen; 0 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 58 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-01 06:56 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 133 Adressen gelesen; 0 hinzugefügt, 1 geändert, 0 entfernt; Änderungen gefunden; 57 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-11-30 06:58 UTC | Änderungen gefunden | beobachtet |
+| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-12-01 06:56 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 06:53](checks/2026-12.md#ch-lexwork-zug-20261201t065345z) | lexwork-zug | 133 | 0 | 1 | 0 | 57 (0) | Änderungen gefunden | — |
 | [2026-11-30 06:55](checks/2026-11.md#ch-lexwork-zug-20261130t065516z) | lexwork-zug | 173 | 0 | 2 | 0 | 58 (0) | Änderungen gefunden | — |
 | [2026-11-29 06:48](checks/2026-11.md#ch-lexwork-zug-20261129t064810z) | lexwork-zug | 232 | 0 | 1 | 0 | 58 (0) | Änderungen gefunden | — |
 | [2026-11-28 08:25](checks/2026-11.md#ch-lexwork-zug-20261128t082504z) | lexwork-zug | 184 | 0 | 2 | 0 | 58 (0) | Änderungen gefunden | — |
