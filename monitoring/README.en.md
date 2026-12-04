@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Zug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-03 06:19 UTC, Zug: systematic collection (bgs.zg.ch): 97 addresses read; 0 added, 0 changed, 0 removed; no change; 57 not published, 0 of them with no reason.
+**Last check:** 2026-12-04 06:23 UTC, Zug: systematic collection (bgs.zg.ch): 97 addresses read; 0 added, 0 changed, 0 removed; no change; 56 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: systematic collection (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | daily | 2026-12-03 06:19 UTC | no change | watched |
+| [Zug: systematic collection (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | daily | 2026-12-04 06:23 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 06:21](checks/2026-12.md#ch-lexwork-zug-20261204t062128z) | lexwork-zug | 97 | 0 | 0 | 0 | 56 (0) | no change | — |
 | [2026-12-03 06:17](checks/2026-12.md#ch-lexwork-zug-20261203t061734z) | lexwork-zug | 97 | 0 | 0 | 0 | 57 (0) | no change | — |
 | [2026-12-02 06:27](checks/2026-12.md#ch-lexwork-zug-20261202t062742z) | lexwork-zug | 98 | 0 | 0 | 0 | 57 (0) | no change | — |
 | [2026-12-01 06:53](checks/2026-12.md#ch-lexwork-zug-20261201t065345z) | lexwork-zug | 133 | 0 | 1 | 0 | 57 (0) | changes found | — |

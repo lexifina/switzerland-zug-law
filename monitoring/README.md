@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Zug: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-03 06:19 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 97 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 57 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-04 06:23 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 97 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 56 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-12-03 06:19 UTC | keine Änderung | beobachtet |
+| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-12-04 06:23 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-04 06:21](checks/2026-12.md#ch-lexwork-zug-20261204t062128z) | lexwork-zug | 97 | 0 | 0 | 0 | 56 (0) | keine Änderung | — |
 | [2026-12-03 06:17](checks/2026-12.md#ch-lexwork-zug-20261203t061734z) | lexwork-zug | 97 | 0 | 0 | 0 | 57 (0) | keine Änderung | — |
 | [2026-12-02 06:27](checks/2026-12.md#ch-lexwork-zug-20261202t062742z) | lexwork-zug | 98 | 0 | 0 | 0 | 57 (0) | keine Änderung | — |
 | [2026-12-01 06:53](checks/2026-12.md#ch-lexwork-zug-20261201t065345z) | lexwork-zug | 133 | 0 | 1 | 0 | 57 (0) | Änderungen gefunden | — |
