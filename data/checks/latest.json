@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:25:39Z",
+ "generated": "2026-12-10T00:56:45Z",
  "latest": {
   "lexwork-zug|switzerland/zug/acts": {
    "attempt": 1,
@@ -23,11 +23,11 @@
     "repo": 618,
     "source_in_scope": 618
    },
-   "check_id": "ch-lexwork-zug-20261209T161612Z",
+   "check_id": "ch-lexwork-zug-20261210T004722Z",
    "commits": null,
    "corpus": "switzerland/zug/acts",
    "error": null,
-   "finished": "2026-12-09T16:18:02Z",
+   "finished": "2026-12-10T00:49:16Z",
    "flags": [],
    "gap": 57,
    "note": "bgs.zg.ch: index of 690 acts (690 in force); held 618; 0 in force and in scope not held yet, 16 out of scope (land-use plans, concessions, directives, forms: as the builder), 56 published only as PDF; 89 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
@@ -47,7 +47,7 @@
    },
    "snapshot": "690 entries, 690 in force (bgs.zg.ch)",
    "source": "lexwork-zug",
-   "started": "2026-12-09T16:16:12Z",
+   "started": "2026-12-10T00:47:22Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 89,
-    "versions_checked": 287,
+    "versions_checked": 258,
     "versions_differ": 0
    }
   }
