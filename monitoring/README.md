@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Zug: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:49 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 97 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 57 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-11 15:07 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-12-10 00:49 UTC | keine Änderung | beobachtet |
+| [Zug: Systematische Sammlung (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | täglich | 2026-12-10 00:49 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:07](checks/2026-12.md#ch-lexwork-zug-20261211t150704z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-zug-20261211t140722z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-zug-20261211t130729z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:08](checks/2026-12.md#ch-lexwork-zug-20261211t120809z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:22](checks/2026-12.md#ch-lexwork-zug-20261211t112208z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:07](checks/2026-12.md#ch-lexwork-zug-20261211t100711z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:07](checks/2026-12.md#ch-lexwork-zug-20261211t090710z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-zug-20261211t052952z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:47](checks/2026-12.md#ch-lexwork-zug-20261210t004722z) | lexwork-zug | 97 | 0 | 0 | 0 | 57 (0) | keine Änderung | — |
 | [2026-12-09 16:16](checks/2026-12.md#ch-lexwork-zug-20261209t161612z) | lexwork-zug | 97 | 0 | 0 | 0 | 57 (0) | keine Änderung | — |
 | [2026-12-08 06:22](checks/2026-12.md#ch-lexwork-zug-20261208t062256z) | lexwork-zug | 97 | 0 | 0 | 0 | 56 (0) | keine Änderung | — |
