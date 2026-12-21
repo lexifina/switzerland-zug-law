@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Zug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-20 16:51 UTC, Zug: systematic collection (bgs.zg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 15:07 UTC, Zug: systematic collection (bgs.zg.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:07](checks/2026-12.md#ch-lexwork-zug-20261221t150715z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 14:07](checks/2026-12.md#ch-lexwork-zug-20261221t140722z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 13:07](checks/2026-12.md#ch-lexwork-zug-20261221t130713z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 12:07](checks/2026-12.md#ch-lexwork-zug-20261221t120721z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 11:07](checks/2026-12.md#ch-lexwork-zug-20261221t110710z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 10:07](checks/2026-12.md#ch-lexwork-zug-20261221t100709z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 09:10](checks/2026-12.md#ch-lexwork-zug-20261221t091007z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 08:10](checks/2026-12.md#ch-lexwork-zug-20261221t081021z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-21 05:20](checks/2026-12.md#ch-lexwork-zug-20261221t052029z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 16:51](checks/2026-12.md#ch-lexwork-zug-20261220t165128z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 12:19](checks/2026-12.md#ch-lexwork-zug-20261220t121934z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-20 09:07](checks/2026-12.md#ch-lexwork-zug-20261220t090717z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
