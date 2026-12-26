@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Zug: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:07 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Zug: Systematische Sammlung (bgs.zg.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-zug-20261226t212523z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-zug-20261223t081008z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-zug-20261223t052042z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:07](checks/2026-12.md#ch-lexwork-zug-20261222t150748z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-zug-20261222t141022z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-zug-20261222t131002z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -124,9 +127,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:09](checks/2026-11.md#ch-lexwork-zug-20261128t070936z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:40](checks/2026-11.md#ch-lexwork-zug-20261128t064018z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 07:01](checks/2026-11.md#ch-lexwork-zug-20261127t070156z) | lexwork-zug | 200 | 0 | 1 | 0 | 56 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-zug-law/compare/15a0ca1ba5a5...e3796d802908) |
-| [2026-11-26 07:05](checks/2026-11.md#ch-lexwork-zug-20261126t070505z) | lexwork-zug | 288 | 55 | 2 | 0 | 59 (0) | Änderungen gefunden | [56](https://github.com/lexifina/switzerland-zug-law/compare/76b8a82c0510...0fda698d1afb) |
-| [2026-11-25 08:10](checks/2026-11.md#ch-lexwork-zug-20261125t081018z) | lexwork-zug | 365 | 205 | 0 | 0 | 107 (0) | Änderungen gefunden | [174](https://github.com/lexifina/switzerland-zug-law/compare/b9766eac6c55...95831c158118) |
-| [2026-11-24 12:51](checks/2026-11.md#ch-lexwork-zug-20261124t125117z) | lexwork-zug | 695 | 351 | 4 | 0 | 232 (0) | Änderungen gefunden | [285](https://github.com/lexifina/switzerland-zug-law/compare/22b4361caae5...2955492a38d0) |
 
 ## Selbst prüfen
 
