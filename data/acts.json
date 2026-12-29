@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "111-1-kantonsverfassung-kv",
-   "path": "111-1-kantonsverfassung-kv",
+   "path": "1/111-1-kantonsverfassung-kv",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Zug",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "121-3-burgerrechtsgesetz",
-   "path": "121-3-burgerrechtsgesetz",
+   "path": "1/121-3-burgerrechtsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend Erwerb und Verlust des Gemeinde- und des Kantonsbürgerrechts",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "122-5-eg-aug",
-   "path": "122-5-eg-aug",
+   "path": "1/122-5-eg-aug",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "131-1-wahl-und-abstimmungsgesetz-wag",
-   "path": "131-1-wahl-und-abstimmungsgesetz-wag",
+   "path": "1/131-1-wahl-und-abstimmungsgesetz-wag",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Wahlen und Abstimmungen",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "151-2",
-   "path": "151-2",
+   "path": "1/151-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "152-3-publikationsgesetz-publg-zg",
-   "path": "152-3-publikationsgesetz-publg-zg",
+   "path": "1/152-3-publikationsgesetz-publg-zg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Veröffentlichung der Erlasse und das Amtsblatt des Kantons Zug",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "152-4",
-   "path": "152-4",
+   "path": "1/152-4",
    "id": null,
    "eli": null,
    "title": "Archivgesetz",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "153-1-organisationsgesetz-og",
-   "path": "153-1-organisationsgesetz-og",
+   "path": "1/153-1-organisationsgesetz-og",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation der Staatsverwaltung",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "154-11-verantwortlichkeitsgesetz",
-   "path": "154-11-verantwortlichkeitsgesetz",
+   "path": "1/154-11-verantwortlichkeitsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "154-21-personalgesetz-pg",
-   "path": "154-21-personalgesetz-pg",
+   "path": "1/154-21-personalgesetz-pg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Arbeitsverhältnis des Staatspersonals",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "154-25-nebenamtsgesetz",
-   "path": "154-25-nebenamtsgesetz",
+   "path": "1/154-25-nebenamtsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "154-31-pensionskassengesetz-pkg",
-   "path": "154-31-pensionskassengesetz-pkg",
+   "path": "1/154-31-pensionskassengesetz-pkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Zuger Pensionskasse",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "156-1-ombudsgesetz",
-   "path": "156-1-ombudsgesetz",
+   "path": "1/156-1-ombudsgesetz",
    "id": "GS GS 30, 551",
    "eli": null,
    "title": "Gesetz über die Ombudsstelle",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "157-1-dsg",
-   "path": "157-1-dsg",
+   "path": "1/157-1-dsg",
    "id": null,
    "eli": null,
    "title": "Datenschutzgesetz",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "158-1-offentlichkeitsgesetz",
-   "path": "158-1-offentlichkeitsgesetz",
+   "path": "1/158-1-offentlichkeitsgesetz",
    "id": "GS GS 2014/023",
    "eli": null,
    "title": "Gesetz über das Öffentlichkeitsprinzip der Verwaltung",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "159-1-videouberwachungsgesetz-videog",
-   "path": "159-1-videouberwachungsgesetz-videog",
+   "path": "1/159-1-videouberwachungsgesetz-videog",
    "id": "GS GS 2014/048",
    "eli": null,
    "title": "Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "161-1-gerichtsorganisationsgesetz-gog",
-   "path": "161-1-gerichtsorganisationsgesetz-gog",
+   "path": "1/161-1-gerichtsorganisationsgesetz-gog",
    "id": "GS GS 30, 619",
    "eli": null,
    "title": "Gesetz über die Organisation der Zivil- und Strafrechtspflege",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "161-2",
-   "path": "161-2",
+   "path": "1/161-2",
    "id": "GS GS 18, 585",
    "eli": null,
    "title": "Gesetz über den Ablauf von Fristen im Gerichts- und Verwaltungsverfahren",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "162-1-verwaltungsrechtspflegegesetz-vrg",
-   "path": "162-1-verwaltungsrechtspflegegesetz-vrg",
+   "path": "1/162-1-verwaltungsrechtspflegegesetz-vrg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Rechtsschutz in Verwaltungssachen",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "163-1-eg-bgfa",
-   "path": "163-1-eg-bgfa",
+   "path": "1/163-1-eg-bgfa",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "171-1-gemeindegesetz-gg",
-   "path": "171-1-gemeindegesetz-gg",
+   "path": "1/171-1-gemeindegesetz-gg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation und die Verwaltung der Gemeinden",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "211-1-eg-zgb",
-   "path": "211-1-eg-zgb",
+   "path": "2/211-1-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "213-4-kinderbetreuungsgesetz-kibeg",
-   "path": "213-4-kinderbetreuungsgesetz-kibeg",
+   "path": "2/213-4-kinderbetreuungsgesetz-kibeg",
    "id": "GS GS 28, 565",
    "eli": null,
    "title": "Gesetz über die familienergänzende Kinderbetreuung",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "213-711-inkassohilfe-und-bevorschussungsgesetz",
-   "path": "213-711-inkassohilfe-und-bevorschussungsgesetz",
+   "path": "2/213-711-inkassohilfe-und-bevorschussungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "215-11",
-   "path": "215-11",
+   "path": "2/215-11",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "215-71-geoinformationsgesetz-geoig-zg",
-   "path": "215-71-geoinformationsgesetz-geoig-zg",
+   "path": "2/215-71-geoinformationsgesetz-geoig-zg",
    "id": "GS GS 31, 507",
    "eli": null,
    "title": "Gesetz über Geoinformation im Kanton Zug",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "216-1-eg-or",
-   "path": "216-1-eg-or",
+   "path": "2/216-1-eg-or",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Schweizerischen Obligationenrecht",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "223-1-beurkundungsgesetz-beurkg",
-   "path": "223-1-beurkundungsgesetz-beurkg",
+   "path": "2/223-1-beurkundungsgesetz-beurkg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "231-1-eg-schkg",
-   "path": "231-1-eg-schkg",
+   "path": "2/231-1-eg-schkg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "251-1-eg-rhg",
-   "path": "251-1-eg-rhg",
+   "path": "2/251-1-eg-rhg",
    "id": "GS GS 30, 31",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "312-1-ustg",
-   "path": "312-1-ustg",
+   "path": "3/312-1-ustg",
    "id": "GS GS 2013/052",
    "eli": null,
    "title": "Übertretungsstrafgesetz",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "312-1-a1-ustg",
-   "path": "312-1-a1-ustg",
+   "path": "3/312-1-a1-ustg",
    "id": "GS GS 2013/052",
    "eli": null,
    "title": "Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss § 15 ÜStG)",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "412-11-schulg",
-   "path": "412-11-schulg",
+   "path": "4/412-11-schulg",
    "id": null,
    "eli": null,
    "title": "Schulgesetz",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "412-31-lehrpersonalgesetz",
-   "path": "412-31-lehrpersonalgesetz",
+   "path": "4/412-31-lehrpersonalgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "413-11-eg-berufsbildung",
-   "path": "413-11-eg-berufsbildung",
+   "path": "4/413-11-eg-berufsbildung",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "414-11",
-   "path": "414-11",
+   "path": "4/414-11",
    "id": null,
    "eli": null,
    "title": "Gesetz über die kantonalen Schulen",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "414-41-ph-gesetz-phg",
-   "path": "414-41-ph-gesetz-phg",
+   "path": "4/414-41-ph-gesetz-phg",
    "id": "GS GS 2013/017",
    "eli": null,
    "title": "Gesetz über die Pädagogische Hochschule Zug",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "416-21",
-   "path": "416-21",
+   "path": "4/416-21",
    "id": null,
    "eli": null,
    "title": "Gesetz über Ausbildungsbeiträge",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "417-1",
-   "path": "417-1",
+   "path": "4/417-1",
    "id": null,
    "eli": null,
    "title": "Sportgesetz",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "421-1",
-   "path": "421-1",
+   "path": "4/421-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des kulturellen Lebens",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "423-11-denkmalschutzgesetz-dmsg",
-   "path": "423-11-denkmalschutzgesetz-dmsg",
+   "path": "4/423-11-denkmalschutzgesetz-dmsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "432-1",
-   "path": "432-1",
+   "path": "4/432-1",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Natur- und Landschaftsschutz",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "446-1",
-   "path": "446-1",
+   "path": "4/446-1",
    "id": "GS GS 28, 1",
    "eli": null,
    "title": "Gesetz über den Steuerausgleich unter den katholischen Kirchgemeinden des Kantons Zug",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "512-1-polg",
-   "path": "512-1-polg",
+   "path": "5/512-1-polg",
    "id": null,
    "eli": null,
    "title": "Polizeigesetz",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "512-2-polizei-organisationsgesetz",
-   "path": "512-2-polizei-organisationsgesetz",
+   "path": "5/512-2-polizei-organisationsgesetz",
    "id": "GS GS 29, 33",
    "eli": null,
    "title": "Gesetz über die Organisation der Polizei",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "531-1-zivilschutzgesetz",
-   "path": "531-1-zivilschutzgesetz",
+   "path": "5/531-1-zivilschutzgesetz",
    "id": "GS GS 30, 755",
    "eli": null,
    "title": "Gesetz für den Zivilschutz",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "541-1-bevolkerungsschutzgesetz-bevsg",
-   "path": "541-1-bevolkerungsschutzgesetz-bevsg",
+   "path": "5/541-1-bevolkerungsschutzgesetz-bevsg",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend den Schutz der Bevölkerung",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "611-1-finanzhaushaltgesetz-fhg",
-   "path": "611-1-finanzhaushaltgesetz-fhg",
+   "path": "6/611-1-finanzhaushaltgesetz-fhg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanzhaushalt des Kantons und der Gemeinden",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "621-1",
-   "path": "621-1",
+   "path": "6/621-1",
    "id": "GS GS 29, 383",
    "eli": null,
    "title": "Gesetz über den direkten Finanzausgleich",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "632-1",
-   "path": "632-1",
+   "path": "6/632-1",
    "id": null,
    "eli": null,
    "title": "Steuergesetz",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "651-1-kantonalbankgesetz-zgkbg",
-   "path": "651-1-kantonalbankgesetz-zgkbg",
+   "path": "6/651-1-kantonalbankgesetz-zgkbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Zuger Kantonalbank",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "661-2",
-   "path": "661-2",
+   "path": "6/661-2",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Salzregal",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "711-7",
-   "path": "711-7",
+   "path": "7/711-7",
    "id": "GS GS 23, 153",
    "eli": null,
    "title": "Gesetz über den Schutz und die Erhaltung der Moränenlandschaft im Raume Menzingen–Neuheim und Umgebung",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "721-6-gnu",
-   "path": "721-6-gnu",
+   "path": "7/721-6-gnu",
    "id": "GS GS 2018/053",
    "eli": null,
    "title": "Gesetz über die Nutzung des Untergrunds",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "721-11-pbg",
-   "path": "721-11-pbg",
+   "path": "7/721-11-pbg",
    "id": null,
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "721-51-subg",
-   "path": "721-51-subg",
+   "path": "7/721-51-subg",
    "id": "GS GS 28, 461",
    "eli": null,
    "title": "Submissionsgesetz",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "722-11-gebaudeversicherungsgesetz-gebvg",
-   "path": "722-11-gebaudeversicherungsgesetz-gebvg",
+   "path": "7/722-11-gebaudeversicherungsgesetz-gebvg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gebäudeversicherung",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "722-21-feuerschutzgesetz-fsg",
-   "path": "722-21-feuerschutzgesetz-fsg",
+   "path": "7/722-21-feuerschutzgesetz-fsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "731-1-gewg",
-   "path": "731-1-gewg",
+   "path": "7/731-1-gewg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gewässer",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "731-1-a1-gewg",
-   "path": "731-1-a1-gewg",
+   "path": "7/731-1-a1-gewg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Gewässer (Anhang: Verzeichnis der öffentlichen Oberflächengewässer)",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "731-2-gewassergebuhrentarif",
-   "path": "731-2-gewassergebuhrentarif",
+   "path": "7/731-2-gewassergebuhrentarif",
    "id": "GS GS 28, 67",
    "eli": null,
    "title": "Gesetz über die Gebühren für besondere Inanspruchnahmen von öffentlichen Gewässern",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "740-1-eng-zg",
-   "path": "740-1-eng-zg",
+   "path": "7/740-1-eng-zg",
    "id": "GS GS 28, 175",
    "eli": null,
    "title": "Energiegesetz",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "751-14-gsw",
-   "path": "751-14-gsw",
+   "path": "7/751-14-gsw",
    "id": null,
    "eli": null,
    "title": "Gesetz über Strassen und Wege",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "751-14-a1-gsw",
-   "path": "751-14-a1-gsw",
+   "path": "7/751-14-a1-gsw",
    "id": "GS GS 25, 319",
    "eli": null,
    "title": "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "751-14-a2-gsw",
-   "path": "751-14-a2-gsw",
+   "path": "7/751-14-a2-gsw",
    "id": "GS GS 25, 319",
    "eli": null,
    "title": "Gesetz über Strassen und Wege (Anhang 2: Verzeichnis der Radstrecken gemäss § 5 GSW)",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "751-14-a3-gsw",
-   "path": "751-14-a3-gsw",
+   "path": "7/751-14-a3-gsw",
    "id": "GS GS 25, 319",
    "eli": null,
    "title": "Gesetz über Strassen und Wege (Anhang 3: Verzeichnis der Wanderwege gemäss § 5 GSW)",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "751-22",
-   "path": "751-22",
+   "path": "7/751-22",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Steuern im Strassenverkehr",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "751-31",
-   "path": "751-31",
+   "path": "7/751-31",
    "id": "GS GS 29, 187",
    "eli": null,
    "title": "Gesetz über den öffentlichen Verkehr",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "753-1",
-   "path": "753-1",
+   "path": "7/753-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "811-1-eg-usg",
-   "path": "811-1-eg-usg",
+   "path": "8/811-1-eg-usg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "821-1-gesundheitsgesetz-gesg",
-   "path": "821-1-gesundheitsgesetz-gesg",
+   "path": "8/821-1-gesundheitsgesetz-gesg",
    "id": "GS GS 30, 1",
    "eli": null,
    "title": "Gesetz über das Gesundheitswesen im Kanton Zug",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "822-1-eg-fap",
-   "path": "822-1-eg-fap",
+   "path": "8/822-1-eg-fap",
    "id": "GS GS 2024/049",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "823-5-eg-betmg",
-   "path": "823-5-eg-betmg",
+   "path": "8/823-5-eg-betmg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "826-11",
-   "path": "826-11",
+   "path": "8/826-11",
    "id": null,
    "eli": null,
    "title": "Spitalgesetz",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "826-12",
-   "path": "826-12",
+   "path": "8/826-12",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Zuger Kantonsspital",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "826-25",
-   "path": "826-25",
+   "path": "8/826-25",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "834-21-eg-entsendegesetz",
-   "path": "834-21-eg-entsendegesetz",
+   "path": "8/834-21-eg-entsendegesetz",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "841-1",
-   "path": "841-1",
+   "path": "8/841-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "841-7-eg-elg",
-   "path": "841-7-eg-elg",
+   "path": "8/841-7-eg-elg",
    "id": "GS GS 29, 857",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "842-1-eg-kvg",
-   "path": "842-1-eg-kvg",
+   "path": "8/842-1-eg-kvg",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "842-6-pramienverbilligungsgesetz-ipvg",
-   "path": "842-6-pramienverbilligungsgesetz-ipvg",
+   "path": "8/842-6-pramienverbilligungsgesetz-ipvg",
    "id": null,
    "eli": null,
    "title": "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "844-1",
-   "path": "844-1",
+   "path": "8/844-1",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Familienzulagen in der Landwirtschaft",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "844-4-famzg",
-   "path": "844-4-famzg",
+   "path": "8/844-4-famzg",
    "id": "GS GS 30, 215",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die Familienzulagen",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "845-5",
-   "path": "845-5",
+   "path": "8/845-5",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "851-211-wohnraumforderungsgesetz-wfg",
-   "path": "851-211-wohnraumforderungsgesetz-wfg",
+   "path": "8/851-211-wohnraumforderungsgesetz-wfg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung von preisgünstigem Wohnraum",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "861-4-sozialhilfegesetz-shg",
-   "path": "861-4-sozialhilfegesetz-shg",
+   "path": "8/861-4-sozialhilfegesetz-shg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Sozialhilfe im Kanton Zug",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "861-5-lbbg",
-   "path": "861-5-lbbg",
+   "path": "8/861-5-lbbg",
    "id": "GS GS 30, 673",
    "eli": null,
    "title": "Gesetz über Leistungen für Menschen mit Behinderung und Betreuungsbedarf",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "915-1-wirtschaftspflegegesetz",
-   "path": "915-1-wirtschaftspflegegesetz",
+   "path": "9/915-1-wirtschaftspflegegesetz",
    "id": "GS GS 2013/058",
    "eli": null,
    "title": "Gesetz über die Wirtschaftspflege im Kanton Zug",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "915-2-gse",
-   "path": "915-2-gse",
+   "path": "9/915-2-gse",
    "id": "GS GS 2025/060",
    "eli": null,
    "title": "Gesetz über Standortentwicklung",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "921-1-eg-landwirtschaft",
-   "path": "921-1-eg-landwirtschaft",
+   "path": "9/921-1-eg-landwirtschaft",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "925-16",
-   "path": "925-16",
+   "path": "9/925-16",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Entschädigungsfonds für Tierverluste",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "931-1-eg-waldgesetz",
-   "path": "931-1-eg-waldgesetz",
+   "path": "9/931-1-eg-waldgesetz",
    "id": null,
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über den Wald",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "932-1-jagdgesetz",
-   "path": "932-1-jagdgesetz",
+   "path": "9/932-1-jagdgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "933-21",
-   "path": "933-21",
+   "path": "9/933-21",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Fischerei",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "942-31",
-   "path": "942-31",
+   "path": "9/942-31",
    "id": null,
    "eli": null,
    "title": "Ruhetags- und Ladenöffnungsgesetz",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "942-46-eg-bgs",
-   "path": "942-46-eg-bgs",
+   "path": "9/942-46-eg-bgs",
    "id": "GS GS 2023/019",
    "eli": null,
    "title": "Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "943-11-gastgewerbegesetz-ggg",
-   "path": "943-11-gastgewerbegesetz-ggg",
+   "path": "9/943-11-gastgewerbegesetz-ggg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "944-1",
-   "path": "944-1",
+   "path": "9/944-1",
    "id": null,
    "eli": null,
    "title": "Tourismusgesetz",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "944-2",
-   "path": "944-2",
+   "path": "9/944-2",
    "id": "GS GS 26, 269",
    "eli": null,
    "title": "Gesetz über die Beherbergungsabgabe",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "121-31-kant-buv",
-   "path": "121-31-kant-buv",
+   "path": "1/121-31-kant-buv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum kantonalen Bürgerrechtsgesetz",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "121-32-uvbug",
-   "path": "121-32-uvbug",
+   "path": "1/121-32-uvbug",
    "id": "GS GS 2017/049",
    "eli": null,
    "title": "Übergangsverordnung zum revidierten Bundesgesetz über das Schweizer Bürgerrecht",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "122-3",
-   "path": "122-3",
+   "path": "1/122-3",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "131-2-wahl-und-abstimmungsverordnung-wav",
-   "path": "131-2-wahl-und-abstimmungsverordnung-wav",
+   "path": "1/131-2-wahl-und-abstimmungsverordnung-wav",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Wahl- und Abstimmungsgesetz",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "132-11-gleichstellungsverordnung-glv-zg",
-   "path": "132-11-gleichstellungsverordnung-glv-zg",
+   "path": "1/132-11-gleichstellungsverordnung-glv-zg",
    "id": "GS GS 2016/046",
    "eli": null,
    "title": "Verordnung über die Gleichstellung von Frau und Mann",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "141-4",
-   "path": "141-4",
+   "path": "1/141-4",
    "id": "GS GS 2016/017",
    "eli": null,
    "title": "Reglement über die Grundsätze zur Übernahme der Weiterbildungskosten für die Mitglieder des Kantonsrats",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "141-111",
-   "path": "141-111",
+   "path": "1/141-111",
    "id": "GS GS 2016/047",
    "eli": null,
    "title": "Reglement betreffend elektronische Abstimmungsanlage im Kantonsratssaal",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "152-31-amtsblattverordnung-abv",
-   "path": "152-31-amtsblattverordnung-abv",
+   "path": "1/152-31-amtsblattverordnung-abv",
    "id": "GS GS 2022/008",
    "eli": null,
    "title": "Verordnung über das Amtsblatt des Kantons Zug",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "152-42",
-   "path": "152-42",
+   "path": "1/152-42",
    "id": "GS GS 31, 427",
    "eli": null,
    "title": "Verordnung über die Aktenführung",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "153-2-organisationsverordnung-ov",
-   "path": "153-2-organisationsverordnung-ov",
+   "path": "1/153-2-organisationsverordnung-ov",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "153-3-delv",
-   "path": "153-3-delv",
+   "path": "1/153-3-delv",
    "id": null,
    "eli": null,
    "title": "Delegationsverordnung",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "153-53-itv",
-   "path": "153-53-itv",
+   "path": "1/153-53-itv",
    "id": null,
    "eli": null,
    "title": "Informatikverordnung",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "153-62-steuerungs-verordnung",
-   "path": "153-62-steuerungs-verordnung",
+   "path": "1/153-62-steuerungs-verordnung",
    "id": "GS GS 31, 217",
    "eli": null,
    "title": "Verordnung betreffend Steuerung der Verwaltungstätigkeit",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "153-64-v-dpv",
-   "path": "153-64-v-dpv",
+   "path": "1/153-64-v-dpv",
    "id": "GS GS 2024/048",
    "eli": null,
    "title": "Verordnung über die digitale Postverarbeitung",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "153-81",
-   "path": "153-81",
+   "path": "1/153-81",
    "id": "GS GS 2019/053",
    "eli": null,
    "title": "Verordnung betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "153-756",
-   "path": "153-756",
+   "path": "1/153-756",
    "id": "GS GS 2025/016",
    "eli": null,
    "title": "Delegationsverordnung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Staatskanzlei",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "153-766-delv-gd",
-   "path": "153-766-delv-gd",
+   "path": "1/153-766-delv-gd",
    "id": "GS GS 2014/075",
    "eli": null,
    "title": "Delegationsverordnung der Gesundheitsdirektion",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "154-28",
-   "path": "154-28",
+   "path": "1/154-28",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Benutzung von elektronischen Geräten und elektronischen Kommunikationsmitteln im Arbeitsverhältnis",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "154-29-telefonnutzungsverordnung-tnv",
-   "path": "154-29-telefonnutzungsverordnung-tnv",
+   "path": "1/154-29-telefonnutzungsverordnung-tnv",
    "id": "GS GS 30, 503",
    "eli": null,
    "title": "Verordnung über die Nutzung von Mobil- und Festnetztelefonen",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "154-211-personalverordnung-pvo",
-   "path": "154-211-personalverordnung-pvo",
+   "path": "1/154-211-personalverordnung-pvo",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "154-213",
-   "path": "154-213",
+   "path": "1/154-213",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "154-214-arbeitszeitverordnung-azvo",
-   "path": "154-214-arbeitszeitverordnung-azvo",
+   "path": "1/154-214-arbeitszeitverordnung-azvo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Arbeitszeit",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "154-215-weiterbildungsverordnung-wbvo",
-   "path": "154-215-weiterbildungsverordnung-wbvo",
+   "path": "1/154-215-weiterbildungsverordnung-wbvo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aus-, Fort- und Weiterbildung sowie den Bildungsurlaub",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "154-219-parkplatzverordnung-ppv",
-   "path": "154-219-parkplatzverordnung-ppv",
+   "path": "1/154-219-parkplatzverordnung-ppv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bewirtschaftung und Zuteilung von Parkplätzen in der kantonalen Verwaltung",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "154-221-entschadigungsverordnung",
-   "path": "154-221-entschadigungsverordnung",
+   "path": "1/154-221-entschadigungsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über besondere Entschädigungen",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "154-223",
-   "path": "154-223",
+   "path": "1/154-223",
    "id": "GS GS 30, 845",
    "eli": null,
    "title": "Reglement über die Abgabe und Entschädigung von Arbeitskleidern und Sicherheitsausrüstung in der Direktion des Innern",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "154-231",
-   "path": "154-231",
+   "path": "1/154-231",
    "id": null,
    "eli": null,
    "title": "Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "154-234-lohneinreihungsverordnung-levo",
-   "path": "154-234-lohneinreihungsverordnung-levo",
+   "path": "1/154-234-lohneinreihungsverordnung-levo",
    "id": "GS GS 2023/083",
    "eli": null,
    "title": "Verordnung über die Referenzfunktionen, den Einreihungsplan und die Lohneinreihung",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "154-236",
-   "path": "154-236",
+   "path": "1/154-236",
    "id": "GS GS 2015/062",
    "eli": null,
    "title": "Verordnung über die Lohneinreihung der Lehrpersonen der Mittel- und Berufsfachschulen sowie der Brückenangebote",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "157-12-vip",
-   "path": "157-12-vip",
+   "path": "1/157-12-vip",
    "id": "GS GS 29, 5",
    "eli": null,
    "title": "Verordnung über die Informationssicherheit von Personendaten",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "157-22-online-verordnung",
-   "path": "157-22-online-verordnung",
+   "path": "1/157-22-online-verordnung",
    "id": "GS GS 29, 801",
    "eli": null,
    "title": "Verordnung über das Bewilligungsverfahren für den elektronischen Datenaustausch",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "159-11-videouberwachungsverordnung-videov",
-   "path": "159-11-videouberwachungsverordnung-videov",
+   "path": "1/159-11-videouberwachungsverordnung-videov",
    "id": "GS GS 2016/022",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "161-3-vo-sta",
-   "path": "161-3-vo-sta",
+   "path": "1/161-3-vo-sta",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Staatsanwaltschaft",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "161-4",
-   "path": "161-4",
+   "path": "1/161-4",
    "id": "GS GS 31, 21",
    "eli": null,
    "title": "Verordnung über die Schlichtungsbehörden",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "161-5-vo-zmg",
-   "path": "161-5-vo-zmg",
+   "path": "1/161-5-vo-zmg",
    "id": "GS GS 2024/071",
    "eli": null,
    "title": "Verordnung über das Zwangsmassnahmengericht",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "161-7-kostenverordnung-obergericht-kov-og",
-   "path": "161-7-kostenverordnung-obergericht-kov-og",
+   "path": "1/161-7-kostenverordnung-obergericht-kov-og",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Kosten in der Zivil- und Strafrechtspflege",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "161-14-vgb",
-   "path": "161-14-vgb",
+   "path": "1/161-14-vgb",
    "id": "GS GS 31, 15",
    "eli": null,
    "title": "Verordnung über die Gerichtsberichterstattung in der Zivil- und Strafrechtspflege",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "161-15-ubersetzungsverordnung-uebv",
-   "path": "161-15-ubersetzungsverordnung-uebv",
+   "path": "1/161-15-ubersetzungsverordnung-uebv",
    "id": "GS GS 2013/077",
    "eli": null,
    "title": "Verordnung betreffend das Übersetzungswesen im behördlichen Verkehr",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "161-76",
-   "path": "161-76",
+   "path": "1/161-76",
    "id": "GS GS 29, 701",
    "eli": null,
    "title": "Verordnung über die Zeichnungs- und Anweisungsberechtigung in der Zivil- und Strafrechtspflege",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "162-12-kosten-vo",
-   "path": "162-12-kosten-vo",
+   "path": "1/162-12-kosten-vo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Kosten im Verfahren vor dem Verwaltungsgericht",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "162-13",
-   "path": "162-13",
+   "path": "1/162-13",
    "id": "GS GS 2015/041",
    "eli": null,
    "title": "Verordnung über die elektronische Übermittlung im Verwaltungsverfahren",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "162-14-zav-vg",
-   "path": "162-14-zav-vg",
+   "path": "1/162-14-zav-vg",
    "id": "GS GS 2024/016",
    "eli": null,
    "title": "Verordnung über die Zeichnungs- und Anweisungsberechtigung am Verwaltungsgericht",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "162-41-kostenverordnung-kov-rr",
-   "path": "162-41-kostenverordnung-kov-rr",
+   "path": "1/162-41-kostenverordnung-kov-rr",
    "id": "GS GS 2021/043",
    "eli": null,
    "title": "Verordnung betreffend Gebühren, Kostenvorschüsse, Parteientschädigungen und Umtriebsentschädigungen in Beschwerdeverfahren vor dem Regierungsrat",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "163-2-anwaltsprufungsverordnung",
-   "path": "163-2-anwaltsprufungsverordnung",
+   "path": "1/163-2-anwaltsprufungsverordnung",
    "id": "GS GS 27, 597",
    "eli": null,
    "title": "Verordnung über die Fähigkeitsprüfung für den Anwaltsberuf und die Beurkundungsprüfung für Rechtsanwältinnen und Rechtsanwälte",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "163-4-anwt",
-   "path": "163-4-anwt",
+   "path": "1/163-4-anwt",
    "id": "GS GS 25, 459",
    "eli": null,
    "title": "Verordnung über den Anwaltstarif",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "171-4",
-   "path": "171-4",
+   "path": "1/171-4",
    "id": null,
    "eli": null,
    "title": "Prüfungsreglement für Gemeindeschreiber und deren Stellvertreter im Beurkundungsrecht",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "212-1-kantonale-zivilstandsverordnung-kant-zstv",
-   "path": "212-1-kantonale-zivilstandsverordnung-kant-zstv",
+   "path": "2/212-1-kantonale-zivilstandsverordnung-kant-zstv",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung über das Zivilstandswesen",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "212-2",
-   "path": "212-2",
+   "path": "2/212-2",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend die Aufsicht über die Stiftungen",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "213-41-pflege-und-adoptionskinderverordnung-pakv",
-   "path": "213-41-pflege-und-adoptionskinderverordnung-pakv",
+   "path": "2/213-41-pflege-und-adoptionskinderverordnung-pakv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "213-42-kinderbetreuungsverordnung-kibev",
-   "path": "213-42-kinderbetreuungsverordnung-kibev",
+   "path": "2/213-42-kinderbetreuungsverordnung-kibev",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "213-42-a1-anhang",
-   "path": "213-42-a1-anhang",
+   "path": "2/213-42-a1-anhang",
    "id": "GS GS 28, 849",
    "eli": null,
    "title": "Verordnung zum Gesetz über die familienergänzende Kinderbetreuung (Kinderbetreuungsverordnung, KiBeV)",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "213-51",
-   "path": "213-51",
+   "path": "2/213-51",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Kosten von Kindesschutzmassnahmen",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "213-52-vesbv",
-   "path": "213-52-vesbv",
+   "path": "2/213-52-vesbv",
    "id": "GS GS 31, 707",
    "eli": null,
    "title": "Verordnung über Entschädigung und Spesenersatz bei Beistandschaften und Vormundschaften",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "213-712-inkassohilfe-und-bevorschussungsverordnung",
-   "path": "213-712-inkassohilfe-und-bevorschussungsverordnung",
+   "path": "2/213-712-inkassohilfe-und-bevorschussungsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "213-713",
-   "path": "213-713",
+   "path": "2/213-713",
    "id": "GS GS 30, 703",
    "eli": null,
    "title": "Verordnung 25 betreffend Anpassungen an die Lohn- und Preisentwicklung bei der Bevorschussung von Unterhaltsbeiträgen",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "215-14",
-   "path": "215-14",
+   "path": "2/215-14",
    "id": null,
    "eli": null,
    "title": "Verordnung über die amtliche Schätzung",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "215-23",
-   "path": "215-23",
+   "path": "2/215-23",
    "id": "GS GS 10, 113 (SH III, 166)",
    "eli": null,
    "title": "Verordnung betreffend die Viehverpfändung",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "215-32",
-   "path": "215-32",
+   "path": "2/215-32",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "215-51",
-   "path": "215-51",
+   "path": "2/215-51",
    "id": "GS GS 29, 535",
    "eli": null,
    "title": "Verordnung über den Umgang mit gefundenen, herrenlosen und sichergestellten Gegenständen",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "215-56-pfandleihverordnung",
-   "path": "215-56-pfandleihverordnung",
+   "path": "2/215-56-pfandleihverordnung",
    "id": "GS GS 29, 649",
    "eli": null,
    "title": "Verordnung über das Pfandleihgewerbe",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "215-142",
-   "path": "215-142",
+   "path": "2/215-142",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren und die Entschädigung für Liegenschaftsschätzungen",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "215-313-it-grundbuch-verordnung",
-   "path": "215-313-it-grundbuch-verordnung",
+   "path": "2/215-313-it-grundbuch-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Führung des Grundbuchs mittels Informatik, den elektronischen Geschäftsverkehr sowie die Aufsicht über das Grundbuch",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "215-711-geoinformationsverordnung-geoiv-zg",
-   "path": "215-711-geoinformationsverordnung-geoiv-zg",
+   "path": "2/215-711-geoinformationsverordnung-geoiv-zg",
    "id": "GS GS 31, 719",
    "eli": null,
    "title": "Verordnung über Geoinformation im Kanton Zug",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "215-712-leitungskatasterverordnung-lkv",
-   "path": "215-712-leitungskatasterverordnung-lkv",
+   "path": "2/215-712-leitungskatasterverordnung-lkv",
    "id": "GS GS 2020/002",
    "eli": null,
    "title": "Verordnung über den Leitungskataster",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "216-12",
-   "path": "216-12",
+   "path": "2/216-12",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "223-11-e-eobv",
-   "path": "223-11-e-eobv",
+   "path": "2/223-11-e-eobv",
    "id": "GS GS 2021/057",
    "eli": null,
    "title": "Einführungsverordnung zur Verordnung des Bundes über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "231-12",
-   "path": "231-12",
+   "path": "2/231-12",
    "id": "GS GS 28, 363",
    "eli": null,
    "title": "Verordnung über die zuständige kantonale Behörde gemäss Art. 230a Abs. 3 SchKG",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "251-12-verordnung-zum-eg-rhg",
-   "path": "251-12-verordnung-zum-eg-rhg",
+   "path": "2/251-12-verordnung-zum-eg-rhg",
    "id": "GS GS 30, 81",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "312-11-vustg",
-   "path": "312-11-vustg",
+   "path": "3/312-11-vustg",
    "id": "GS GS 2013/053",
    "eli": null,
    "title": "Verordnung zum Übertretungsstrafgesetz",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "315-1-vohg",
-   "path": "315-1-vohg",
+   "path": "3/315-1-vohg",
    "id": null,
    "eli": null,
    "title": "Kantonale Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "321-4",
-   "path": "321-4",
+   "path": "3/321-4",
    "id": "GS GS 27, 535",
    "eli": null,
    "title": "Vollziehungsverordnung zu Art. 119 f. StGB über die Durchführung des straflosen Schwangerschaftsabbruchs",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "321-21-dna-verordnung",
-   "path": "321-21-dna-verordnung",
+   "path": "3/321-21-dna-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Einführung des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "321-21-a1-dna-verordnung",
-   "path": "321-21-a1-dna-verordnung",
+   "path": "3/321-21-a1-dna-verordnung",
    "id": "GS GS 29, 539",
    "eli": null,
    "title": "Verordnung zur Einführung des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (Anhang)",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "331-11-jvv",
-   "path": "331-11-jvv",
+   "path": "3/331-11-jvv",
    "id": "GS GS 2018/011",
    "eli": null,
    "title": "Justizvollzugsverordnung",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "331-31-vo-kost",
-   "path": "331-31-vo-kost",
+   "path": "3/331-31-vo-kost",
    "id": "GS GS 30, 839",
    "eli": null,
    "title": "Verordnung betreffend Koordinationsstelle für das Strafregister",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "331-71-vvj",
-   "path": "331-71-vvj",
+   "path": "3/331-71-vvj",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Vollzug der Schutzmassnahmen und Strafen gegenüber Jugendlichen",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "332-313-reglement-rekurskommission-jva-bostadel",
-   "path": "332-313-reglement-rekurskommission-jva-bostadel",
+   "path": "3/332-313-reglement-rekurskommission-jva-bostadel",
    "id": "GS GS 2021/065",
    "eli": null,
    "title": "Reglement der Rekurskommission der Justizvollzugsanstalt Bostadel",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "411-7",
-   "path": "411-7",
+   "path": "4/411-7",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Schulgeld für auswärtige Schülerinnen und Schüler an der Kantonsschule, an der Diplommittelschule und an der Berufsvorbereitungsschule",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "411-213",
-   "path": "411-213",
+   "path": "4/411-213",
    "id": "GS GS 2023/030",
    "eli": null,
    "title": "Reglement über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "412-35",
-   "path": "412-35",
+   "path": "4/412-35",
    "id": null,
    "eli": null,
    "title": "Reglement über die Intensivweiterbildung der Lehrpersonen an den gemeindlichen Schulen",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "412-111-schulverordnung-schulv",
-   "path": "412-111-schulverordnung-schulv",
+   "path": "4/412-111-schulverordnung-schulv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Schulgesetz",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "412-112-schulreglement-schulr",
-   "path": "412-112-schulreglement-schulr",
+   "path": "4/412-112-schulreglement-schulr",
    "id": null,
    "eli": null,
    "title": "Reglement zum Schulgesetz",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "412-113-promotionsreglement-promr",
-   "path": "412-113-promotionsreglement-promr",
+   "path": "4/412-113-promotionsreglement-promr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Promotion an den öffentlichen Schulen",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "412-114",
-   "path": "412-114",
+   "path": "4/412-114",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend das Übertrittsverfahren",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "412-116",
-   "path": "412-116",
+   "path": "4/412-116",
    "id": "GS GS 29, 1037",
    "eli": null,
    "title": "Reglement über die Handelsdiplomprüfungen an den privaten Wirtschaftsmittelschulen im Kanton Zug",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "412-312-schulsubventions-verordnung",
-   "path": "412-312-schulsubventions-verordnung",
+   "path": "4/412-312-schulsubventions-verordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung betreffend Pauschalbeiträge an die Besoldungen des gemeindlichen Lehrpersonals",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "413-12-reglement-bildungszentren",
-   "path": "413-12-reglement-bildungszentren",
+   "path": "4/413-12-reglement-bildungszentren",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation und den Betrieb der Bildungszentren",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "413-14-reglement-hfw",
-   "path": "413-14-reglement-hfw",
+   "path": "4/413-14-reglement-hfw",
    "id": "GS GS 31, 259",
    "eli": null,
    "title": "Reglement über die Höhere Fachschule für Wirtschaft",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "413-16",
-   "path": "413-16",
+   "path": "4/413-16",
    "id": "GS GS 29, 323",
    "eli": null,
    "title": "Reglement über die Höhere Fachschule für Technik und Gestaltung (HFTG)",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "413-17-reglement-hflw",
-   "path": "413-17-reglement-hflw",
+   "path": "4/413-17-reglement-hflw",
    "id": "GS GS 31, 591",
    "eli": null,
    "title": "Reglement über die Höhere Fachschule Landwirtschaft",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "413-20-reglement-hfie",
-   "path": "413-20-reglement-hfie",
+   "path": "4/413-20-reglement-hfie",
    "id": "GS GS 2020/075",
    "eli": null,
    "title": "Reglement über die Höhere Fachschule für Informatik und Elektrotechnik (HFIE)",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "413-115",
-   "path": "413-115",
+   "path": "4/413-115",
    "id": "GS GS 27, 627",
    "eli": null,
    "title": "Verordnung über die Durchführung von Anerkennungsverfahren von nicht eidgenössisch geregelten höheren Bildungsgängen und höheren Bildungseinrichtungen (Höhere Fachschulen)",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "413-116",
-   "path": "413-116",
+   "path": "4/413-116",
    "id": "GS GS 2018/014",
    "eli": null,
    "title": "Verordnung über die Erhebung von Gebühren im Amt für Berufsberatung",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "413-123",
-   "path": "413-123",
+   "path": "4/413-123",
    "id": "GS GS 28, 813",
    "eli": null,
    "title": "Verordnung betreffend die Entschädigung für Experten- und Referententätigkeit in der Berufsbildung",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "413-124",
-   "path": "413-124",
+   "path": "4/413-124",
    "id": "GS GS 2014/003",
    "eli": null,
    "title": "Reglement für die Förderung von überdurchschnittlichen Leistungen am GIBZ",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "413-171",
-   "path": "413-171",
+   "path": "4/413-171",
    "id": "GS GS 2014/028",
    "eli": null,
    "title": "Reglement über die Höhere Berufsbildung Bäuerin",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "414-14",
-   "path": "414-14",
+   "path": "4/414-14",
    "id": null,
    "eli": null,
    "title": "Reglement über die Maturitätsprüfungen an den kantonalen und an den anerkannten privaten Gymnasien",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "414-51",
-   "path": "414-51",
+   "path": "4/414-51",
    "id": "GS GS 2015/056",
    "eli": null,
    "title": "Verordnung über die Unterrichtsverpflichtung der Lehrpersonen der Mittel- und Berufsfachschulen sowie der Brückenangebote",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "414-113-kmv",
-   "path": "414-113-kmv",
+   "path": "4/414-113-kmv",
    "id": "GS GS 2024/043",
    "eli": null,
    "title": "Verordnung über die kantonalen Mittelschulen",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "414-121",
-   "path": "414-121",
+   "path": "4/414-121",
    "id": "GS GS 2018/027",
    "eli": null,
    "title": "Reglement für den Eintritt in die und den Wechsel zwischen den kantonalen Mittelschulen",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "414-143",
-   "path": "414-143",
+   "path": "4/414-143",
    "id": "GS GS 2026/017",
    "eli": null,
    "title": "Verordnung betreffend die Entschädigung für Prüfungsexpertinnen und -experten an kantonalen Mittelschulen und an anerkannten privaten Gymnasien",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "414-151",
-   "path": "414-151",
+   "path": "4/414-151",
    "id": "GS GS 31, 189",
    "eli": null,
    "title": "Reglement über die Abschlussprüfungen an der Wirtschaftsmittelschule Zug",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "414-185",
-   "path": "414-185",
+   "path": "4/414-185",
    "id": "GS GS 30, 473",
    "eli": null,
    "title": "Reglement über die Brückenangebote",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "414-191",
-   "path": "414-191",
+   "path": "4/414-191",
    "id": null,
    "eli": null,
    "title": "Reglement über die Abschlussprüfungen an der Fachmittelschule",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "414-312-pvo-hslu",
-   "path": "414-312-pvo-hslu",
+   "path": "4/414-312-pvo-hslu",
    "id": "GS GS 2023/046",
    "eli": null,
    "title": "Personalverordnung der Hochschule Luzern, FH Zentralschweiz",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "414-313-gebuhrenverordnung-hslu-gebvo-hslu",
-   "path": "414-313-gebuhrenverordnung-hslu-gebvo-hslu",
+   "path": "4/414-313-gebuhrenverordnung-hslu-gebvo-hslu",
    "id": "GS GS 2025/005",
    "eli": null,
    "title": "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "414-411-ph-verordnung-phv",
-   "path": "414-411-ph-verordnung-phv",
+   "path": "4/414-411-ph-verordnung-phv",
    "id": "GS GS 2013/039",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Pädagogische Hochschule Zug",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "414-412-phgeb",
-   "path": "414-412-phgeb",
+   "path": "4/414-412-phgeb",
    "id": "GS GS 2013/040",
    "eli": null,
    "title": "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "414-413-studienreglement-stur",
-   "path": "414-413-studienreglement-stur",
+   "path": "4/414-413-studienreglement-stur",
    "id": "GS GS 2013/026",
    "eli": null,
    "title": "Reglement über die Studiengänge der Pädagogischen Hochschule Zug",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "414-511",
-   "path": "414-511",
+   "path": "4/414-511",
    "id": "GS GS 2016/002",
    "eli": null,
    "title": "Reglement betreffend die Berücksichtigung von Mehr- und Minderlektionen der Lehrpersonen der kantonalen Schulen",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "414-611-entschadigung-besondere-aufgaben-lehrpersonen",
-   "path": "414-611-entschadigung-besondere-aufgaben-lehrpersonen",
+   "path": "4/414-611-entschadigung-besondere-aufgaben-lehrpersonen",
    "id": "GS GS 2017/038",
    "eli": null,
    "title": "Reglement über die Entschädigung für besondere Aufgaben von Lehrpersonen der Mittelschulen sowie der Berufsfachschulen und des Brückenangebots",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "416-213-ausbv",
-   "path": "416-213-ausbv",
+   "path": "4/416-213-ausbv",
    "id": "GS GS 2025/044",
    "eli": null,
    "title": "Verordnung zum Gesetz über Ausbildungsbeiträge",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "416-311-beitrage-fremdsprachenaufenthalt",
-   "path": "416-311-beitrage-fremdsprachenaufenthalt",
+   "path": "4/416-311-beitrage-fremdsprachenaufenthalt",
    "id": "GS GS 2017/048",
    "eli": null,
    "title": "Reglement über die Beiträge für den obligatorischen Fremdsprachenaufenthalt der kantonalen Mittelschulen",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "417-16",
-   "path": "417-16",
+   "path": "4/417-16",
    "id": "GS GS 28, 497",
    "eli": null,
    "title": "Verordnung über den Sportfonds",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "432-2-heckenverordnung",
-   "path": "432-2-heckenverordnung",
+   "path": "4/432-2-heckenverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zur Erhaltung und Förderung der Hecken und Feldgehölze",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "436-1",
-   "path": "436-1",
+   "path": "4/436-1",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Tierschutzgesetz",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "436-1-a1",
-   "path": "436-1-a1",
+   "path": "4/436-1-a1",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Tierschutzgesetz (Anhang: Gebührentarif)",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "446-21",
-   "path": "446-21",
+   "path": "4/446-21",
    "id": "GS GS 29, 1015",
    "eli": null,
    "title": "Reglement über den Steuerausgleich unter den katholischen Kirchgemeinden des Kantons Zug",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "512-4-vdbap",
-   "path": "512-4-vdbap",
+   "path": "5/512-4-vdbap",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Dienstgrade und die Beförderung der Angehörigen der Polizei mit hoheitlicher polizeilicher Gewalt",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "512-14",
-   "path": "512-14",
+   "path": "5/512-14",
    "id": "GS GS 29, 545",
    "eli": null,
    "title": "Verordnung über die Ausrüstung der Polizei",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "512-15",
-   "path": "512-15",
+   "path": "5/512-15",
    "id": "GS GS 29, 1045",
    "eli": null,
    "title": "Verordnung über Datenbearbeitungssysteme für die Polizei",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "512-22-rayon-verordnung",
-   "path": "512-22-rayon-verordnung",
+   "path": "5/512-22-rayon-verordnung",
    "id": "GS GS 29, 611",
    "eli": null,
    "title": "Verordnung über die Festlegung des Wohnsitzrayons für Mitarbeitende der Polizei",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "512-22-a1-anhang-rayon-verordnung",
-   "path": "512-22-a1-anhang-rayon-verordnung",
+   "path": "5/512-22-a1-anhang-rayon-verordnung",
    "id": "GS GS 2022/037",
    "eli": null,
    "title": "Verordnung über die Festlegung des Wohnsitzrayons für Mitarbeitende der Polizei (Anhang: Liste politischer Gemeinden gemäss § 3 Rayon-Verordnung)",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "512-26",
-   "path": "512-26",
+   "path": "5/512-26",
    "id": "GS GS 29, 549",
    "eli": null,
    "title": "Verordnung über den Kostenersatz für polizeiliche Leistungen",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "514-1",
-   "path": "514-1",
+   "path": "5/514-1",
    "id": "GS GS 31, 137",
    "eli": null,
    "title": "Verordnung zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "521-1",
-   "path": "521-1",
+   "path": "5/521-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Militärverwaltung",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "521-4-wpev-zg",
-   "path": "521-4-wpev-zg",
+   "path": "5/521-4-wpev-zg",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Wehrpflichtersatzabgabe",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "521-811",
-   "path": "521-811",
+   "path": "5/521-811",
    "id": null,
    "eli": null,
    "title": "Verordnung über den zugerischen Winkelriedfonds",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "531-11",
-   "path": "531-11",
+   "path": "5/531-11",
    "id": "GS GS 31, 155",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz betreffend Zivilschutz",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "531-14",
-   "path": "531-14",
+   "path": "5/531-14",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Alarmorganisation in Friedenszeiten",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "531-111",
-   "path": "531-111",
+   "path": "5/531-111",
    "id": "GS GS 2026/041",
    "eli": null,
    "title": "Reglement über die Steuerung des Schutzraumbaus im Kanton Zug",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "611-11-fhv",
-   "path": "611-11-fhv",
+   "path": "6/611-11-fhv",
    "id": null,
    "eli": null,
    "title": "Finanzhaushaltverordnung",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "611-35-vsri",
-   "path": "611-35-vsri",
+   "path": "6/611-35-vsri",
    "id": "GS GS 31, 433",
    "eli": null,
    "title": "Verordnung über die Sicherung und Rückerstattung von Investitionsbeiträgen an Dritte",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "612-11-covid-19-stutzungsfondsverordnung",
-   "path": "612-11-covid-19-stutzungsfondsverordnung",
+   "path": "6/612-11-covid-19-stutzungsfondsverordnung",
    "id": "GS GS 2020/012",
    "eli": null,
    "title": "Verordnung zur Errichtung eines Stützungsfonds in Folge des Coronavirus",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "612-12-covid-19-kreditverordnung",
-   "path": "612-12-covid-19-kreditverordnung",
+   "path": "6/612-12-covid-19-kreditverordnung",
    "id": "GS GS 2020/013",
    "eli": null,
    "title": "Verordnung zur Bewilligung des Kredits für die kantonale Verwaltung und die Gerichte zur Bewältigung der Auswirkungen des Coronavirus",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "612-14-covid-19-lotterie-und-sportfondsverordnung",
-   "path": "612-14-covid-19-lotterie-und-sportfondsverordnung",
+   "path": "6/612-14-covid-19-lotterie-und-sportfondsverordnung",
    "id": "GS GS 2020/015",
    "eli": null,
    "title": "Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "612-17",
-   "path": "612-17",
+   "path": "6/612-17",
    "id": "GS GS 2020/077",
    "eli": null,
    "title": "Verordnung zur Umsetzung der Covid-19-Kulturverordnung",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "612-18-covid-19-hartefallverordnung",
-   "path": "612-18-covid-19-hartefallverordnung",
+   "path": "6/612-18-covid-19-hartefallverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der COVID-19-Epidemie",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "612-19-covid-19-hartefallverordnung-2022",
-   "path": "612-19-covid-19-hartefallverordnung-2022",
+   "path": "6/612-19-covid-19-hartefallverordnung-2022",
    "id": "GS GS 2022/013",
    "eli": null,
    "title": "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie im Jahr 2022",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "612-141",
-   "path": "612-141",
+   "path": "6/612-141",
    "id": "GS GS 2020/026",
    "eli": null,
    "title": "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "632-11",
-   "path": "632-11",
+   "path": "6/632-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Steuergesetz",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "632-12-ves",
-   "path": "632-12-ves",
+   "path": "6/632-12-ves",
    "id": "GS GS 2025/011",
    "eli": null,
    "title": "Verordnung über die elektronische Einreichung der Steuererklärung",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "632-15",
-   "path": "632-15",
+   "path": "6/632-15",
    "id": "GS GS 31, 463",
    "eli": null,
    "title": "Verordnung über die Verlustscheinbewirtschaftung für die kantonale Verwaltung und die Gerichte",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "632-15-a1",
-   "path": "632-15-a1",
+   "path": "6/632-15-a1",
    "id": "GS GS 31, 463",
    "eli": null,
    "title": "Verordnung über die Verlustscheinbewirtschaftung für die kantonale Verwaltung und die Gerichte (Anhang)",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "711-11-ev-rpg",
-   "path": "711-11-ev-rpg",
+   "path": "7/711-11-ev-rpg",
    "id": "GS GS 2026/030",
    "eli": null,
    "title": "Dringliche Einführungsverordnung zum Bundesgesetz über die Raumplanung",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "721-53-subv",
-   "path": "721-53-subv",
+   "path": "7/721-53-subv",
    "id": null,
    "eli": null,
    "title": "Submissionsverordnung",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "721-61-v-gnu",
-   "path": "721-61-v-gnu",
+   "path": "7/721-61-v-gnu",
    "id": "GS GS 2018/054",
    "eli": null,
    "title": "Verordnung zum Gesetz über die Nutzung des Untergrunds",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "721-111-v-pbg",
-   "path": "721-111-v-pbg",
+   "path": "7/721-111-v-pbg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Planungs- und Baugesetz",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "722-111-vo-gebvg",
-   "path": "722-111-vo-gebvg",
+   "path": "7/722-111-vo-gebvg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Gebäudeversicherung",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "722-114-lohneinreihungs-und-entschadigungsreglement-gvzg-ler-gvzg",
-   "path": "722-114-lohneinreihungs-und-entschadigungsreglement-gvzg-ler-gvzg",
+   "path": "7/722-114-lohneinreihungs-und-entschadigungsreglement-gvzg-ler-gvzg",
    "id": "GS GS 2023/078",
    "eli": null,
    "title": "Reglement betreffend Lohneinreihung und Entschädigungen von Mitarbeitenden der Gebäudeversicherung Zug",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "722-211-feuerschutzverordnung-fsv",
-   "path": "722-211-feuerschutzverordnung-fsv",
+   "path": "7/722-211-feuerschutzverordnung-fsv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über den Feuerschutz",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "722-212-feuerschutzreglement-fsr",
-   "path": "722-212-feuerschutzreglement-fsr",
+   "path": "7/722-212-feuerschutzreglement-fsr",
    "id": "GS GS 2022/070",
    "eli": null,
    "title": "Reglement zum Gesetz über den Feuerschutz",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "731-11-v-gewg",
-   "path": "731-11-v-gewg",
+   "path": "7/731-11-v-gewg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über die Gewässer",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "732-22",
-   "path": "732-22",
+   "path": "7/732-22",
    "id": "GS GS 28, 603",
    "eli": null,
    "title": "Reglement über die Abfallbewirtschaftung des Zeba",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "732-22-a1",
-   "path": "732-22-a1",
+   "path": "7/732-22-a1",
    "id": "GS GS 28, 603",
    "eli": null,
    "title": "Reglement über die Abfallbewirtschaftung des Zeba (Anhang)",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "732-26-gebuhrenreglement-des-zeba",
-   "path": "732-26-gebuhrenreglement-des-zeba",
+   "path": "7/732-26-gebuhrenreglement-des-zeba",
    "id": "GS GS 26, 615",
    "eli": null,
    "title": "Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "732-26-a1-gebuhrenreglement-des-zeba",
-   "path": "732-26-a1-gebuhrenreglement-des-zeba",
+   "path": "7/732-26-a1-gebuhrenreglement-des-zeba",
    "id": "GS GS 26, 615",
    "eli": null,
    "title": "Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen (Anhang)",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "740-11-v-eng-zg",
-   "path": "740-11-v-eng-zg",
+   "path": "7/740-11-v-eng-zg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Energiegesetz",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "740-161",
-   "path": "740-161",
+   "path": "7/740-161",
    "id": "GS GS 30, 405",
    "eli": null,
    "title": "Verordnung zum Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "740-162-v-krb-energiebeitrage-ii",
-   "path": "740-162-v-krb-energiebeitrage-ii",
+   "path": "7/740-162-v-krb-energiebeitrage-ii",
    "id": "GS GS 31, 479",
    "eli": null,
    "title": "Verordnung zum Kantonsratsbeschluss betreffend zweiten Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "751-21",
-   "path": "751-21",
+   "path": "7/751-21",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Strassenverkehr und die Strassensignalisation",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "751-21-a1",
-   "path": "751-21-a1",
+   "path": "7/751-21-a1",
    "id": "GS GS 2015/073",
    "eli": null,
    "title": "Verordnung über den Strassenverkehr und die Strassensignalisation (Anhang 1)",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "751-141-v-gsw",
-   "path": "751-141-v-gsw",
+   "path": "7/751-141-v-gsw",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Gesetz über Strassen und Wege",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "751-221-vo-gs",
-   "path": "751-221-vo-gs",
+   "path": "7/751-221-vo-gs",
    "id": "GS GS 28, 571",
    "eli": null,
    "title": "Verordnung über die Gebühren im Strassenverkehr",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "751-222-knv",
-   "path": "751-222-knv",
+   "path": "7/751-222-knv",
    "id": "GS GS 2017/078",
    "eli": null,
    "title": "Verordnung über die Kontrollschildnummern",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "751-312",
-   "path": "751-312",
+   "path": "7/751-312",
    "id": null,
    "eli": null,
    "title": "Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderung",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "753-3-bootsstationierungsverordnung-bsvo",
-   "path": "753-3-bootsstationierungsverordnung-bsvo",
+   "path": "7/753-3-bootsstationierungsverordnung-bsvo",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Inbetriebnahme und das Stationieren von Booten",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "753-5",
-   "path": "753-5",
+   "path": "7/753-5",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Drachensegeln auf den Gewässern des Kantons Zug",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "753-6",
-   "path": "753-6",
+   "path": "7/753-6",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Wakeboarden und andere vergleichbare Wassersportarten auf dem Zuger- und dem Ägerisee",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "753-11-schiffsgebuhrenverordnung-sgv",
-   "path": "753-11-schiffsgebuhrenverordnung-sgv",
+   "path": "7/753-11-schiffsgebuhrenverordnung-sgv",
    "id": "GS GS 28, 579",
    "eli": null,
    "title": "Verordnung über die Gebühren im Schiffsverkehr",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "753-12-v-eg-bsg",
-   "path": "753-12-v-eg-bsg",
+   "path": "7/753-12-v-eg-bsg",
    "id": "GS GS 2020/009",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "753-32-einwasserungsverordnung",
-   "path": "753-32-einwasserungsverordnung",
+   "path": "7/753-32-einwasserungsverordnung",
    "id": "GS GS 2024/028",
    "eli": null,
    "title": "Verordnung über das Einwassern von Booten",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "754-1",
-   "path": "754-1",
+   "path": "7/754-1",
    "id": "GS GS 16, 507",
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Luftfahrt",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "811-11-v-eg-usg",
-   "path": "811-11-v-eg-usg",
+   "path": "8/811-11-v-eg-usg",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "816-1-v-chemg",
-   "path": "816-1-v-chemg",
+   "path": "8/816-1-v-chemg",
    "id": "GS GS 30, 257",
    "eli": null,
    "title": "Verordnung über den Vollzug der eidgenössischen Chemikaliengesetzgebung",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "821-11-gesundheitsverordnung-gesv",
-   "path": "821-11-gesundheitsverordnung-gesv",
+   "path": "8/821-11-gesundheitsverordnung-gesv",
    "id": "GS GS 30, 163",
    "eli": null,
    "title": "Verordnung über das Gesundheitswesen im Kanton Zug",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "821-13",
-   "path": "821-13",
+   "path": "8/821-13",
    "id": "GS GS 30, 807",
    "eli": null,
    "title": "Verordnung über das Krebsregister",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "821-18-nareg-vo",
-   "path": "821-18-nareg-vo",
+   "path": "8/821-18-nareg-vo",
    "id": "GS GS 2017/026",
    "eli": null,
    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "822-11-v-eg-fap",
-   "path": "822-11-v-eg-fap",
+   "path": "8/822-11-v-eg-fap",
    "id": "GS GS 2024/050",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "822-111-reglement-fap",
-   "path": "822-111-reglement-fap",
+   "path": "8/822-111-reglement-fap",
    "id": "GS GS 2024/051",
    "eli": null,
    "title": "Reglement über die Durchführung des Beitragswesens im Rahmen der Förderung der Ausbildung im Bereich der Pflege",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "823-2-heilmittelverordnung-hmv",
-   "path": "823-2-heilmittelverordnung-hmv",
+   "path": "8/823-2-heilmittelverordnung-hmv",
    "id": "GS GS 30, 191",
    "eli": null,
    "title": "Verordnung über den Verkehr mit Heilmitteln",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "824-2-vv-lmg",
-   "path": "824-2-vv-lmg",
+   "path": "8/824-2-vv-lmg",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "824-4-reglement-qualitatsbescheinigung-rqb",
-   "path": "824-4-reglement-qualitatsbescheinigung-rqb",
+   "path": "8/824-4-reglement-qualitatsbescheinigung-rqb",
    "id": "GS GS 30, 261",
    "eli": null,
    "title": "Reglement zur Qualitätsbescheinigung über die lebensmittelrechtliche Sicherheit",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "825-31",
-   "path": "825-31",
+   "path": "8/825-31",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "826-113-langzeitpflege-verordnung-lpfv",
-   "path": "826-113-langzeitpflege-verordnung-lpfv",
+   "path": "8/826-113-langzeitpflege-verordnung-lpfv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die stationäre und ambulante Langzeitpflege",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "826-251",
-   "path": "826-251",
+   "path": "8/826-251",
    "id": "GS GS 2019/011",
    "eli": null,
    "title": "Verordnung über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "831-1",
-   "path": "831-1",
+   "path": "8/831-1",
    "id": "GS GS 14 , 455",
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesbeschluss über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "832-1",
-   "path": "832-1",
+   "path": "8/832-1",
    "id": "GS GS 28, 29",
    "eli": null,
    "title": "Reglement der tripartiten Kommission Arbeitsmarkt",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "834-17",
-   "path": "834-17",
+   "path": "8/834-17",
    "id": "GS GS 30, 205",
    "eli": null,
    "title": "Reglement über das kantonale Kontrollorgan im Bereich der Bekämpfung der Schwarzarbeit («Pflichtenheft»)",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "834-211",
-   "path": "834-211",
+   "path": "8/834-211",
    "id": null,
    "eli": null,
    "title": "Verordnung zum EG Entsendegesetz",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "841-11",
-   "path": "841-11",
+   "path": "8/841-11",
    "id": "GS GS 24, 257",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "841-712",
-   "path": "841-712",
+   "path": "8/841-712",
    "id": "GS GS 31, 81",
    "eli": null,
    "title": "Verordnung über die maximal anrechenbaren Kosten für Tagestaxen bei den Ergänzungsleistungen",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "841-714-elkv",
-   "path": "841-714-elkv",
+   "path": "8/841-714-elkv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "841-714-a1-elkv",
-   "path": "841-714-a1-elkv",
+   "path": "8/841-714-a1-elkv",
    "id": "GS GS 29, 601",
    "eli": null,
    "title": "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (Anhang: Liste der Hilfsmittel, Pflegehilfs- und Behandlungsgeräte (§ 19 Abs. 1)",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "842-5",
-   "path": "842-5",
+   "path": "8/842-5",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Bundesgesetz über die Unfallversicherung",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "842-11-v-eg-kvg",
-   "path": "842-11-v-eg-kvg",
+   "path": "8/842-11-v-eg-kvg",
    "id": "GS GS 2013/027",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "842-13-zulassungsverordnung",
-   "path": "842-13-zulassungsverordnung",
+   "path": "8/842-13-zulassungsverordnung",
    "id": "GS GS 2017/014",
    "eli": null,
    "title": "Verordnung über die Zulassung von Ärztinnen und Ärzten im ambulanten Bereich",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "842-13-a1-zulassungsverordnung",
-   "path": "842-13-a1-zulassungsverordnung",
+   "path": "8/842-13-a1-zulassungsverordnung",
    "id": "GS GS 2023/035",
    "eli": null,
    "title": "Verordnung über die Zulassung von Ärztinnen und Ärzten im ambulanten Bereich (Anhang)",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "842-61",
-   "path": "842-61",
+   "path": "8/842-61",
    "id": "GS GS 2017/080",
    "eli": null,
    "title": "Verordnung zum Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "844-412",
-   "path": "844-412",
+   "path": "8/844-412",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "845-1",
-   "path": "845-1",
+   "path": "8/845-1",
    "id": "GS GS 26, 463",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "851-212-wohnraumforderungsverordnung-wfv",
-   "path": "851-212-wohnraumforderungsverordnung-wfv",
+   "path": "8/851-212-wohnraumforderungsverordnung-wfv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Förderung von preisgünstigem Wohnraum",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "861-41-sozialhilfeverordnung",
-   "path": "861-41-sozialhilfeverordnung",
+   "path": "8/861-41-sozialhilfeverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Sozialhilfegesetz",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "861-42",
-   "path": "861-42",
+   "path": "8/861-42",
    "id": "GS GS 30, 99",
    "eli": null,
    "title": "Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "861-512-lbbv",
-   "path": "861-512-lbbv",
+   "path": "8/861-512-lbbv",
    "id": "GS GS 30, 691",
    "eli": null,
    "title": "Verordnung über Leistungen für Menschen mit Behinderung und Betreuungsbedarf",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "861-514-reglement-eigenleistung-rege",
-   "path": "861-514-reglement-eigenleistung-rege",
+   "path": "8/861-514-reglement-eigenleistung-rege",
    "id": "GS GS 31, 49",
    "eli": null,
    "title": "Reglement über die Eigenleistungen im Rahmen des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "911-1",
-   "path": "911-1",
+   "path": "9/911-1",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation und die Aufgaben der wirtschaftlichen Landesversorgung",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "915-21-standortentwicklungsverordnung-sevo",
-   "path": "915-21-standortentwicklungsverordnung-sevo",
+   "path": "9/915-21-standortentwicklungsverordnung-sevo",
    "id": "GS GS 2025/061",
    "eli": null,
    "title": "Vollziehungsverordnung zum Gesetz über Standortentwicklung",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "921-11",
-   "path": "921-11",
+   "path": "9/921-11",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz Landwirtschaft",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "921-12",
-   "path": "921-12",
+   "path": "9/921-12",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Vollzug der landwirtschaftlichen Deklarationsverordnung",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "921-15",
-   "path": "921-15",
+   "path": "9/921-15",
    "id": "GS GS 29, 239",
    "eli": null,
    "title": "Verordnung über die Überwachung und Bekämpfung von schädlichen Organismen",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "921-153",
-   "path": "921-153",
+   "path": "9/921-153",
    "id": "GS GS 2021/013",
    "eli": null,
    "title": "Reglement über die Vergütungen für angeordnete Überwachungs- und Bekämpfungsmassnahmen von schädlichen Organismen",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "922-31",
-   "path": "922-31",
+   "path": "9/922-31",
    "id": "GS GS 30, 443",
    "eli": null,
    "title": "Reglement zum Ressourcenprojekt Ammoniak der Zentralschweizer Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "924-25",
-   "path": "924-25",
+   "path": "9/924-25",
    "id": "GS GS 30, 159",
    "eli": null,
    "title": "Reglement über die kontrollierte Ursprungsbezeichnung für Weine",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "925-11",
-   "path": "925-11",
+   "path": "9/925-11",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zum Tierseuchengesetz",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "925-161",
-   "path": "925-161",
+   "path": "9/925-161",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Entschädigungsfonds für Tierverluste",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "925-161-a1",
-   "path": "925-161-a1",
+   "path": "9/925-161-a1",
    "id": "GS GS 31, 621",
    "eli": null,
    "title": "Verordnung über den Entschädigungsfonds für Tierverluste (Anhang 1: Entschädigungspauschalen bei unmittelbaren Folgen von Präventionsmassnahmen)",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "932-11-jagdverordnung",
-   "path": "932-11-jagdverordnung",
+   "path": "9/932-11-jagdverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "932-13",
-   "path": "932-13",
+   "path": "9/932-13",
    "id": "GS GS 26, 655",
    "eli": null,
    "title": "Reglement über die Jagdausbildung und -prüfung",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "933-112",
-   "path": "933-112",
+   "path": "9/933-112",
    "id": "GS GS 2019/042",
    "eli": null,
    "title": "Reglement über die Zulassungs- und Vergabekriterien für die Berufsfischerei auf dem Zugersee",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "933-211",
-   "path": "933-211",
+   "path": "9/933-211",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Fischerei",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "942-11",
-   "path": "942-11",
+   "path": "9/942-11",
    "id": null,
    "eli": null,
    "title": "Vollziehungsverordnung zur Bundesgesetzgebung über das Messwesen",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "942-51-ksprstv",
-   "path": "942-51-ksprstv",
+   "path": "9/942-51-ksprstv",
    "id": "GS GS 31, 275",
    "eli": null,
    "title": "Kantonale Sprengstoffverordnung",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "942-461-kantonale-geldspielverordnung-v-eg-bgs",
-   "path": "942-461-kantonale-geldspielverordnung-v-eg-bgs",
+   "path": "9/942-461-kantonale-geldspielverordnung-v-eg-bgs",
    "id": "GS GS 2023/020",
    "eli": null,
    "title": "Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "131-11",
-   "path": "131-11",
+   "path": "1/131-11",
    "id": "GS GS 30, 421",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Anzahl Kantonsratsmandate für die einzelnen Gemeinden (Wahlen 2026)",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "141-1-go-kr",
-   "path": "141-1-go-kr",
+   "path": "1/141-1-go-kr",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "141-2",
-   "path": "141-2",
+   "path": "1/141-2",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Entschädigung der Fraktionen des Kantonsrats",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "151-1-go-rr",
-   "path": "151-1-go-rr",
+   "path": "1/151-1-go-rr",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrats",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "152-33",
-   "path": "152-33",
+   "path": "1/152-33",
    "id": null,
    "eli": null,
    "title": "Leitlinien zur Kommunikation",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "153-5",
-   "path": "153-5",
+   "path": "1/153-5",
    "id": "GS GS 23, 197",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "153-8",
-   "path": "153-8",
+   "path": "1/153-8",
    "id": "GS GS 2018/059",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Änderung der namentlichen Nennung der Direktionen und der Ämter in den Gesetzessammlungen durch die neutralen Bezeichnungen «zuständige Direktion» und «zuständiges Amt»",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "153-21",
-   "path": "153-21",
+   "path": "1/153-21",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "153-711",
-   "path": "153-711",
+   "path": "1/153-711",
    "id": null,
    "eli": null,
    "title": "Verfügung über die Unterzeichnungsbefugnisse in der Direktion des Innern und die Delegation von Zuständigkeiten der Direktion des Innern an die Ämter, besonders im Personalbereich",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "153-712-delv-zibu",
-   "path": "153-712-delv-zibu",
+   "path": "1/153-712-delv-zibu",
    "id": "GS GS 26, 689",
    "eli": null,
    "title": "Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern an das Direktionssekretariat und an den Zivilstands- und Bürgerrechtsdienst in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "153-713",
-   "path": "153-713",
+   "path": "1/153-713",
    "id": "GS GS 2018/001",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Grundbuch und Geoinformation",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "153-714",
-   "path": "153-714",
+   "path": "1/153-714",
    "id": "GS GS 27, 725",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "153-715",
-   "path": "153-715",
+   "path": "1/153-715",
    "id": "GS GS 28, 25",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Direktionssekretariat",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "153-716",
-   "path": "153-716",
+   "path": "1/153-716",
    "id": "GS GS 29, 747",
    "eli": null,
    "title": "Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "153-717",
-   "path": "153-717",
+   "path": "1/153-717",
    "id": "GS GS 31, 215",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "153-718",
-   "path": "153-718",
+   "path": "1/153-718",
    "id": "GS GS 2013/003",
    "eli": null,
    "title": "Verfügung über die Delegation der Entscheidungsbefugnis der Direktion des Innern über Anträge zur Sperrung der Veröffentlichung von Personenangaben aus dem Grundbuch im Internet und zum Vollzug der Sperrung an das Grundbuch- und Vermessungsamt",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "153-719",
-   "path": "153-719",
+   "path": "1/153-719",
    "id": "GS GS 2013/006",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Kindes- und Erwachsenenschutz",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "153-719-1",
-   "path": "153-719-1",
+   "path": "1/153-719-1",
    "id": "GS GS 2013/057",
    "eli": null,
    "title": "Verfügung über die Delegation von Anhörungen im Rahmen der Gewährung des rechtlichen Gehörs betreffend Massnahmen des Kindes- und Erwachsenenschutzes an einzelne Mitarbeitende",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "153-721",
-   "path": "153-721",
+   "path": "1/153-721",
    "id": null,
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "153-731",
-   "path": "153-731",
+   "path": "1/153-731",
    "id": null,
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "153-732",
-   "path": "153-732",
+   "path": "1/153-732",
    "id": "GS GS 28, 459",
    "eli": null,
    "title": "Verfügung über die Delegation der Befugnis für verfahrensleitende Verfügungen der Volkswirtschaftsdirektion in Verwaltungs- und Beschwerdeverfahren",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "153-734",
-   "path": "153-734",
+   "path": "1/153-734",
    "id": "GS GS 30, 425",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Direktionssekretariat",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "153-735",
-   "path": "153-735",
+   "path": "1/153-735",
    "id": "GS GS 31, 347",
    "eli": null,
    "title": "Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Volkswirtschaftsdirektion",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "153-742",
-   "path": "153-742",
+   "path": "1/153-742",
    "id": null,
    "eli": null,
    "title": "Verfügung über die Delegation von Zuständigkeiten der Baudirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren, Verwaltungsbeschwerde- sowie Verwaltungsgerichtsbeschwerdeverfahren",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "153-743",
-   "path": "153-743",
+   "path": "1/153-743",
    "id": "GS GS 31, 145",
    "eli": null,
    "title": "Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "153-744",
-   "path": "153-744",
+   "path": "1/153-744",
    "id": "GS GS 2014/073",
    "eli": null,
    "title": "Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Baudirektion",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "153-751",
-   "path": "153-751",
+   "path": "1/153-751",
    "id": "GS GS 31, 107",
    "eli": null,
    "title": "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an die Zuger Polizei",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "153-753-delegationsverfugung-sd-delv-sd",
-   "path": "153-753-delegationsverfugung-sd-delv-sd",
+   "path": "1/153-753-delegationsverfugung-sd-delv-sd",
    "id": null,
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "153-754",
-   "path": "153-754",
+   "path": "1/153-754",
    "id": "GS GS 2013/001",
    "eli": null,
    "title": "Verfügung über die Regelung der Zuständigkeit betreffend individuelle Personalgeschäfte bei der Sicherheitsdirektion",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "153-755",
-   "path": "153-755",
+   "path": "1/153-755",
    "id": "GS GS 2013/073",
    "eli": null,
    "title": "Verfügung über die Delegation von Entscheidungsbefugnissen der Sicherheitsdirektion im Bereich der polizeilichen Unterstützungseinsätze an die Zuger Polizei",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "153-771",
-   "path": "153-771",
+   "path": "1/153-771",
    "id": "GS GS 31, 413",
    "eli": null,
    "title": "Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "153-772",
-   "path": "153-772",
+   "path": "1/153-772",
    "id": "GS GS 2016/003",
    "eli": null,
    "title": "Verfügung über die Delegation von Zuständigkeiten der Finanzdirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren, Verwaltungsbeschwerde- sowie Verwaltungsgerichtsbeschwerdeverfahren",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "154-26",
-   "path": "154-26",
+   "path": "1/154-26",
    "id": "GS GS 29, 1027",
    "eli": null,
    "title": "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "154-51",
-   "path": "154-51",
+   "path": "1/154-51",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "154-216",
-   "path": "154-216",
+   "path": "1/154-216",
    "id": "GS GS 25, 161",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "154-312",
-   "path": "154-312",
+   "path": "1/154-312",
    "id": "GS GS 2014/006",
    "eli": null,
    "title": "Anforderungsprofil für die vom Regierungsrat gewählten Mitglieder des Vorstands der Zuger Pensionskasse",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "161-111-go-kg",
-   "path": "161-111-go-kg",
+   "path": "1/161-111-go-kg",
    "id": "GS GS 30, 723",
    "eli": null,
    "title": "Geschäftsordnung des Kantonsgerichts",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "161-112-go-og",
-   "path": "161-112-go-og",
+   "path": "1/161-112-go-og",
    "id": "GS GS 30, 713",
    "eli": null,
    "title": "Geschäftsordnung des Obergerichts",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "161-113-go-sg",
-   "path": "161-113-go-sg",
+   "path": "1/161-113-go-sg",
    "id": "GS GS 30, 729",
    "eli": null,
    "title": "Geschäftsordnung des Strafgerichts",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "161-811",
-   "path": "161-811",
+   "path": "1/161-811",
    "id": "GS GS 30, 481",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Obergericht für die Amtsperiode 2025–2030",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "161-812",
-   "path": "161-812",
+   "path": "1/161-812",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Mitglieder und Ersatzmitglieder sowie der Zahl der Vollämter und Teilämter (inklusive Beschäftigungsgrade) im Kantonsgericht und im Strafgericht für die Amtsperiode 2025–2030",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "161-813",
-   "path": "161-813",
+   "path": "1/161-813",
    "id": "GS GS 25, 201",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend zweites Hauptamt im Verwaltungsgericht ab der Amtsperiode 1997–2000",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "161-814",
-   "path": "161-814",
+   "path": "1/161-814",
    "id": "GS GS 30, 59",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend drittes Hauptamt im Verwaltungsgericht ab 2009",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "161-815",
-   "path": "161-815",
+   "path": "1/161-815",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen für die Zivil- und Strafrechtspflege für die Jahre 2007 – 2012",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "161-816",
-   "path": "161-816",
+   "path": "1/161-816",
    "id": "GS GS 28, 673",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend die Bewilligung von Personalstellen beim Verwaltungsgericht für die Jahre 2007–2012",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "162-2",
-   "path": "162-2",
+   "path": "1/162-2",
    "id": "GS GS 2024/007",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Haupt-, Teil- und Nebenämter (inklusive Beschäftigungsgrade) im Verwaltungsgericht für die Amtsperiode 2025–2030",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "162-11-go-vg",
-   "path": "162-11-go-vg",
+   "path": "1/162-11-go-vg",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Verwaltungsgerichts",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "162-32",
-   "path": "162-32",
+   "path": "1/162-32",
    "id": "GS GS 31, 491",
    "eli": null,
    "title": "Geschäftsordnung für die Schätzungskommission",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "212-3",
-   "path": "212-3",
+   "path": "2/212-3",
    "id": "GS GS 28, 421",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend den Beitritt zum Konkordat vom 19. April 2004 über die Zentralschweizer BVG- und Stiftungsaufsicht",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "212-31",
-   "path": "212-31",
+   "path": "2/212-31",
    "id": "GS GS 28, 425",
    "eli": null,
    "title": "Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "212-313",
-   "path": "212-313",
+   "path": "2/212-313",
    "id": "GS GS 28, 505",
    "eli": null,
    "title": "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) betreffend die Aufsicht über die Stiftungen",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "212-315",
-   "path": "212-315",
+   "path": "2/212-315",
    "id": "GS GS 28, 511",
    "eli": null,
    "title": "Ausführungsbestimmungen der Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) über die berufliche Vorsorge",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "213-53",
-   "path": "213-53",
+   "path": "2/213-53",
    "id": "GS GS 2015/057",
    "eli": null,
    "title": "Geschäftsordnung Amt für Kindes- und Erwachsenenschutz Zug",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "215-35-grundbuchgebuhrentarif",
-   "path": "215-35-grundbuchgebuhrentarif",
+   "path": "2/215-35-grundbuchgebuhrentarif",
    "id": "GS GS 29, 577",
    "eli": null,
    "title": "Gesetz über den Gebührentarif im Grundbuchwesen",
@@ -7919,7 +7919,7 @@
   },
   {
    "slug": "231-7",
-   "path": "231-7",
+   "path": "2/231-7",
    "id": "GS Fundstelle in Sammlung der Gesetze für den Kanton Luzern 1833, S. 186 f",
    "eli": null,
    "title": "Völkerrechtliche Erklärung betreffend Gleichbehandlung von Staatsangehörigen im Konkursverfahren",
@@ -7940,7 +7940,7 @@
   },
   {
    "slug": "231-8",
-   "path": "231-8",
+   "path": "2/231-8",
    "id": "GS Fundstelle in der Zürcherischen Gesetzessammlung GS II, 564",
    "eli": null,
    "title": "Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen",
@@ -7961,7 +7961,7 @@
   },
   {
    "slug": "332-1",
-   "path": "332-1",
+   "path": "3/332-1",
    "id": "GS SR 354.1; nicht in GS.",
    "eli": null,
    "title": "Übereinkunft betreffend die Polizeitransporte",
@@ -7982,7 +7982,7 @@
   },
   {
    "slug": "332-31",
-   "path": "332-31",
+   "path": "3/332-31",
    "id": null,
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Basel-Stadt und Zug zur Errichtung und zum Betrieb einer gemeinsamen Strafanstalt im Bostadel (Kanton Zug)",
@@ -8003,7 +8003,7 @@
   },
   {
    "slug": "332-33-strafvollzugskonkordat",
-   "path": "332-33-strafvollzugskonkordat",
+   "path": "3/332-33-strafvollzugskonkordat",
    "id": "GS GS 29, 69",
    "eli": null,
    "title": "Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen",
@@ -8024,7 +8024,7 @@
   },
   {
    "slug": "332-311",
-   "path": "332-311",
+   "path": "3/332-311",
    "id": "GS GS 26, 883",
    "eli": null,
    "title": "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel",
@@ -8045,7 +8045,7 @@
   },
   {
    "slug": "332-312-ho-jva-bostadel",
-   "path": "332-312-ho-jva-bostadel",
+   "path": "3/332-312-ho-jva-bostadel",
    "id": "GS GS 2015/045",
    "eli": null,
    "title": "Hausordnung für die Justizvollzugsanstalt (JVA) Bostadel",
@@ -8066,7 +8066,7 @@
   },
   {
    "slug": "411-1",
-   "path": "411-1",
+   "path": "4/411-1",
    "id": "GS GS 20, 90",
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -8087,7 +8087,7 @@
   },
   {
    "slug": "411-2",
-   "path": "411-2",
+   "path": "4/411-2",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -8108,7 +8108,7 @@
   },
   {
    "slug": "411-2-a1",
-   "path": "411-2-a1",
+   "path": "4/411-2-a1",
    "id": "GS GS 25, 93",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang)",
@@ -8129,7 +8129,7 @@
   },
   {
    "slug": "411-2-a3",
-   "path": "411-2-a3",
+   "path": "4/411-2-a3",
    "id": "GS GS 2017/025",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Anpassung der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -8150,7 +8150,7 @@
   },
   {
    "slug": "411-3-maturitats-anerkennungsreglement-mar",
-   "path": "411-3-maturitats-anerkennungsreglement-mar",
+   "path": "4/411-3-maturitats-anerkennungsreglement-mar",
    "id": "GS GS 30, 293",
    "eli": null,
    "title": "Reglement über die Anerkennung von gymnasialen Maturitätsausweisen",
@@ -8171,7 +8171,7 @@
   },
   {
    "slug": "411-6-interkantonale-universitatsvereinbarung-iuv",
-   "path": "411-6-interkantonale-universitatsvereinbarung-iuv",
+   "path": "4/411-6-interkantonale-universitatsvereinbarung-iuv",
    "id": "GS GS 2021/048",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -8192,7 +8192,7 @@
   },
   {
    "slug": "411-6-a1-interkantonale-universitatsvereinbarung-iuv",
-   "path": "411-6-a1-interkantonale-universitatsvereinbarung-iuv",
+   "path": "4/411-6-a1-interkantonale-universitatsvereinbarung-iuv",
    "id": "GS GS 2021/007",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen",
@@ -8213,7 +8213,7 @@
   },
   {
    "slug": "411-61-anhang",
-   "path": "411-61-anhang",
+   "path": "4/411-61-anhang",
    "id": "GS GS 2021/048",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV)",
@@ -8234,7 +8234,7 @@
   },
   {
    "slug": "411-218",
-   "path": "411-218",
+   "path": "4/411-218",
    "id": "GS GS 29, 837",
    "eli": null,
    "title": "Reglement über die Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische Heilpädagogik)",
@@ -8255,7 +8255,7 @@
   },
   {
    "slug": "412-12-rsz",
-   "path": "412-12-rsz",
+   "path": "4/412-12-rsz",
    "id": "GS GS 31, 467",
    "eli": null,
    "title": "Regionales Schulabkommen Zentralschweiz",
@@ -8276,7 +8276,7 @@
   },
   {
    "slug": "412-32",
-   "path": "412-32",
+   "path": "4/412-32",
    "id": "GS GS 2022/062",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend die solidarische Finanzierung der Beschulung von Kindern und Jugendlichen mit Asylstatus",
@@ -8297,7 +8297,7 @@
   },
   {
    "slug": "413-13-schulordnung-bildungszentren",
-   "path": "413-13-schulordnung-bildungszentren",
+   "path": "4/413-13-schulordnung-bildungszentren",
    "id": null,
    "eli": null,
    "title": "Schulordnung des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums",
@@ -8318,7 +8318,7 @@
   },
   {
    "slug": "413-18",
-   "path": "413-18",
+   "path": "4/413-18",
    "id": "GS GS 30, 423",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beteiligung des Kantons am Weiterbildungsinstitut für Energie- und Rohstoff-Rückgewinnung Zug (WERZ)",
@@ -8339,7 +8339,7 @@
   },
   {
    "slug": "413-19-hfsv",
-   "path": "413-19-hfsv",
+   "path": "4/413-19-hfsv",
    "id": "GS GS 2013/021",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -8360,7 +8360,7 @@
   },
   {
    "slug": "413-19-a1-hfsv",
-   "path": "413-19-a1-hfsv",
+   "path": "4/413-19-a1-hfsv",
    "id": "GS GS 2013/021",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -8381,7 +8381,7 @@
   },
   {
    "slug": "413-21",
-   "path": "413-21",
+   "path": "4/413-21",
    "id": "GS GS 2025/035",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Standortbeitrag an die Mieterausbaukosten eines Bildungszentrums von XUND in Rotkreuz",
@@ -8402,7 +8402,7 @@
   },
   {
    "slug": "413-30",
-   "path": "413-30",
+   "path": "4/413-30",
    "id": "GS GS 2026/039",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BSFV)",
@@ -8423,7 +8423,7 @@
   },
   {
    "slug": "413-41",
-   "path": "413-41",
+   "path": "4/413-41",
    "id": "GS GS 23, 901",
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld",
@@ -8444,7 +8444,7 @@
   },
   {
    "slug": "413-41-a1",
-   "path": "413-41-a1",
+   "path": "4/413-41-a1",
    "id": "GS GS 23, 901",
    "eli": null,
    "title": "Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (Anhang 1: Beiträge der Stiftungsmitglieder an die Baukosten)",
@@ -8465,7 +8465,7 @@
   },
   {
    "slug": "413-111",
-   "path": "413-111",
+   "path": "4/413-111",
    "id": "GS GS 29, 759",
    "eli": null,
    "title": "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung",
@@ -8486,7 +8486,7 @@
   },
   {
    "slug": "413-112",
-   "path": "413-112",
+   "path": "4/413-112",
    "id": "GS GS 29, 763",
    "eli": null,
    "title": "Ausführungsbestimmungen 2 zum Einführungsgesetz Berufsbildung (Regelung des Qualifikationsverfahrens)",
@@ -8507,7 +8507,7 @@
   },
   {
    "slug": "413-113",
-   "path": "413-113",
+   "path": "4/413-113",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum)",
@@ -8528,7 +8528,7 @@
   },
   {
    "slug": "413-122",
-   "path": "413-122",
+   "path": "4/413-122",
    "id": "GS GS 28, 357",
    "eli": null,
    "title": "Entschädigung für die Teilnahme an Kursen für Lehrabschlussprüfungs-Expertinnen und -Experten",
@@ -8549,7 +8549,7 @@
   },
   {
    "slug": "414-17",
-   "path": "414-17",
+   "path": "4/414-17",
    "id": "GS GS 2014/041",
    "eli": null,
    "title": "Disziplinarordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule",
@@ -8570,7 +8570,7 @@
   },
   {
    "slug": "414-22",
-   "path": "414-22",
+   "path": "4/414-22",
    "id": "GS GS 2021/075",
    "eli": null,
    "title": "Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen",
@@ -8591,7 +8591,7 @@
   },
   {
    "slug": "414-31-fhz-konkordat",
-   "path": "414-31-fhz-konkordat",
+   "path": "4/414-31-fhz-konkordat",
    "id": "GS GS 26, 559",
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011",
@@ -8612,7 +8612,7 @@
   },
   {
    "slug": "414-31-a1-fhz-konkordat",
-   "path": "414-31-a1-fhz-konkordat",
+   "path": "4/414-31-a1-fhz-konkordat",
    "id": "GS GS 31, 641",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011",
@@ -8633,7 +8633,7 @@
   },
   {
    "slug": "414-50-hochschulkonkordat",
-   "path": "414-50-hochschulkonkordat",
+   "path": "4/414-50-hochschulkonkordat",
    "id": "GS GS 2015/052",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -8654,7 +8654,7 @@
   },
   {
    "slug": "414-50-a1-hochschulkonkordat",
-   "path": "414-50-a1-hochschulkonkordat",
+   "path": "4/414-50-a1-hochschulkonkordat",
    "id": "GS GS 2015/052",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich (Anhang)",
@@ -8675,7 +8675,7 @@
   },
   {
    "slug": "414-50-a2-hochschulkonkordat",
-   "path": "414-50-a2-hochschulkonkordat",
+   "path": "4/414-50-a2-hochschulkonkordat",
    "id": "GS GS 2015/052",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich",
@@ -8696,7 +8696,7 @@
   },
   {
    "slug": "414-131-po-lzg-ksz",
-   "path": "414-131-po-lzg-ksz",
+   "path": "4/414-131-po-lzg-ksz",
    "id": null,
    "eli": null,
    "title": "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug",
@@ -8717,7 +8717,7 @@
   },
   {
    "slug": "414-132-po-lzg-ksm",
-   "path": "414-132-po-lzg-ksm",
+   "path": "4/414-132-po-lzg-ksm",
    "id": "GS GS 2015/026",
    "eli": null,
    "title": "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Menzingen",
@@ -8738,7 +8738,7 @@
   },
   {
    "slug": "414-133-po-kzg-ksm",
-   "path": "414-133-po-kzg-ksm",
+   "path": "4/414-133-po-kzg-ksm",
    "id": "GS GS 2015/027",
    "eli": null,
    "title": "Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Menzingen",
@@ -8759,7 +8759,7 @@
   },
   {
    "slug": "414-135-po-lzg-ksr",
-   "path": "414-135-po-lzg-ksr",
+   "path": "4/414-135-po-lzg-ksr",
    "id": "GS GS 2025/029",
    "eli": null,
    "title": "Promotionsordnung für das Langzeitgymnasium der Kantonsschule Rotkreuz",
@@ -8780,7 +8780,7 @@
   },
   {
    "slug": "414-136-po-kzg-ksr",
-   "path": "414-136-po-kzg-ksr",
+   "path": "4/414-136-po-kzg-ksr",
    "id": "GS GS 2025/030",
    "eli": null,
    "title": "Promotionsordnung für das Kurzzeitgymnasium der Kantonsschule Rotkreuz",
@@ -8801,7 +8801,7 @@
   },
   {
    "slug": "414-154-po-wms",
-   "path": "414-154-po-wms",
+   "path": "4/414-154-po-wms",
    "id": "GS GS 2015/035",
    "eli": null,
    "title": "Promotionsordnung für die Wirtschaftsmittelschule Zug",
@@ -8822,7 +8822,7 @@
   },
   {
    "slug": "414-164-ao",
-   "path": "414-164-ao",
+   "path": "4/414-164-ao",
    "id": "GS GS 2015/028",
    "eli": null,
    "title": "Absenzenordnung für die kantonalen Gymnasien, die Fachmittelschule und die Wirtschaftsmittelschule",
@@ -8843,7 +8843,7 @@
   },
   {
    "slug": "414-192",
-   "path": "414-192",
+   "path": "4/414-192",
    "id": null,
    "eli": null,
    "title": "Promotionsordnung für die Fachmittelschule",
@@ -8864,7 +8864,7 @@
   },
   {
    "slug": "414-301",
-   "path": "414-301",
+   "path": "4/414-301",
    "id": "GS GS 28, 621",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung",
@@ -8885,7 +8885,7 @@
   },
   {
    "slug": "414-302-fhv",
-   "path": "414-302-fhv",
+   "path": "4/414-302-fhv",
    "id": "GS GS 28, 623",
    "eli": null,
    "title": "Interkantonale Fachhochschulvereinbarung (FHV) ab 2005",
@@ -8906,7 +8906,7 @@
   },
   {
    "slug": "414-311",
-   "path": "414-311",
+   "path": "4/414-311",
    "id": "GS GS 2014/026",
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Verordnung",
@@ -8927,7 +8927,7 @@
   },
   {
    "slug": "414-361-1",
-   "path": "414-361-1",
+   "path": "4/414-361-1",
    "id": "GS GS 31, 241",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013",
@@ -8948,7 +8948,7 @@
   },
   {
    "slug": "414-361-1-a1",
-   "path": "414-361-1-a1",
+   "path": "4/414-361-1-a1",
    "id": "GS GS 31, 241",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 1: Vereinbarung der Kantone Uri, Schwyz, Obwalden, Nidwalden und Zug über die Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz)",
@@ -8969,7 +8969,7 @@
   },
   {
    "slug": "414-361-1-a2",
-   "path": "414-361-1-a2",
+   "path": "4/414-361-1-a2",
    "id": "GS GS 31, 241",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Aufhebung des PHZ-Konkordats per 31. Juli 2013 (Anhang 2: Vereinbarung über den Vollzug der Aufhebung des Konkordats über die Pädagogische Hochschule Zentralschweiz",
@@ -8990,7 +8990,7 @@
   },
   {
    "slug": "414-362-a2",
-   "path": "414-362-a2",
+   "path": "4/414-362-a2",
    "id": "GS GS 2022/040",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Austritt des Kantons Zug aus der Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich vom 21. September 1999",
@@ -9011,7 +9011,7 @@
   },
   {
    "slug": "416-162",
-   "path": "416-162",
+   "path": "4/416-162",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Gewährung von Beiträgen an die Werkjahr- und Berufswahlschule in Horgen",
@@ -9032,7 +9032,7 @@
   },
   {
    "slug": "416-212",
-   "path": "416-212",
+   "path": "4/416-212",
    "id": "GS GS 2020/004",
    "eli": null,
    "title": "Interkantonale Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -9053,7 +9053,7 @@
   },
   {
    "slug": "416-212-a1",
-   "path": "416-212-a1",
+   "path": "4/416-212-a1",
    "id": "GS GS 2020/005",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen",
@@ -9074,7 +9074,7 @@
   },
   {
    "slug": "417-2",
-   "path": "417-2",
+   "path": "4/417-2",
    "id": "GS GS 2019/056",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug an die Aufbaukosten des OYM-Colleges",
@@ -9095,7 +9095,7 @@
   },
   {
    "slug": "417-3",
-   "path": "417-3",
+   "path": "4/417-3",
    "id": "GS GS 2023/023",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug an die Ausbaukosten des OYM College Campus (Internat)",
@@ -9116,7 +9116,7 @@
   },
   {
    "slug": "417-4",
-   "path": "417-4",
+   "path": "4/417-4",
    "id": "GS GS 2025/018",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Darlehen an die EVZ Sport AG (EVZ) zur Finanzierung der Stadionerweiterung",
@@ -9137,7 +9137,7 @@
   },
   {
    "slug": "421-2",
-   "path": "421-2",
+   "path": "4/421-2",
    "id": "GS GS 23, 43",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Einlage in den kantonalen Kulturfonds",
@@ -9158,7 +9158,7 @@
   },
   {
    "slug": "421-3",
-   "path": "421-3",
+   "path": "4/421-3",
    "id": "GS GS 29, 999",
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen",
@@ -9179,7 +9179,7 @@
   },
   {
    "slug": "421-3-a1",
-   "path": "421-3-a1",
+   "path": "4/421-3-a1",
    "id": "GS GS 29, 999",
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Anhang 1: Liste der überregionalen Kultureinrichtungen)",
@@ -9200,7 +9200,7 @@
   },
   {
    "slug": "421-3-a2",
-   "path": "421-3-a2",
+   "path": "4/421-3-a2",
    "id": "GS GS 29, 999",
    "eli": null,
    "title": "Vereinbarung über die interkantonale Zusammenarbeit im Bereich überregionaler Kultureinrichtungen (Anhang 2: Zusatzprotokolle der Kantone Luzern und Zug)",
@@ -9221,7 +9221,7 @@
   },
   {
    "slug": "423-31",
-   "path": "423-31",
+   "path": "4/423-31",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend die Übernahme der Burgliegenschaft in Zug sowie die Errichtung einer Stiftung für den Betrieb eines Museums in der Burg",
@@ -9242,7 +9242,7 @@
   },
   {
    "slug": "423-31-a1",
-   "path": "423-31-a1",
+   "path": "4/423-31-a1",
    "id": "GS GS 20, 577",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend die Übernahme der Burgliegenschaft in Zug sowie die Errichtung einer Stiftung für den Betrieb eines Museums in der Burg (Anhang: Abtretungsvertrag)",
@@ -9263,7 +9263,7 @@
   },
   {
    "slug": "423-51",
-   "path": "423-51",
+   "path": "4/423-51",
    "id": "GS GS 31, 99",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beiträge an das Verkehrshaus der Schweiz",
@@ -9284,7 +9284,7 @@
   },
   {
    "slug": "423-311",
-   "path": "423-311",
+   "path": "4/423-311",
    "id": null,
    "eli": null,
    "title": "Satzungen der Stiftung «Museum in der Burg Zug»",
@@ -9305,7 +9305,7 @@
   },
   {
    "slug": "424-1",
-   "path": "424-1",
+   "path": "4/424-1",
    "id": "GS GS 22, 499",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beteiligung an der Stadt- und Kantonsbibliothek",
@@ -9326,7 +9326,7 @@
   },
   {
    "slug": "432-113",
-   "path": "432-113",
+   "path": "4/432-113",
    "id": "GS Nicht in GS",
    "eli": null,
    "title": "Unterschutzstellung der Weinbergschnecke",
@@ -9347,7 +9347,7 @@
   },
   {
    "slug": "439-1",
-   "path": "439-1",
+   "path": "4/439-1",
    "id": "GS GS 22, 731",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt des Kantons Zug zur Stiftung «Villette Cham»",
@@ -9368,7 +9368,7 @@
   },
   {
    "slug": "442-2",
-   "path": "442-2",
+   "path": "4/442-2",
    "id": "GS [nicht angegeben]",
    "eli": null,
    "title": "Übereinkunft zwischen den hohen Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bistums Basel",
@@ -9389,7 +9389,7 @@
   },
   {
    "slug": "511-1-polizeikonkordat-zentralschweiz",
-   "path": "511-1-polizeikonkordat-zentralschweiz",
+   "path": "5/511-1-polizeikonkordat-zentralschweiz",
    "id": "GS GS 30, 771",
    "eli": null,
    "title": "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz",
@@ -9410,7 +9410,7 @@
   },
   {
    "slug": "511-2-viclas-konkordat",
-   "path": "511-2-viclas-konkordat",
+   "path": "5/511-2-viclas-konkordat",
    "id": "GS GS 31, 121",
    "eli": null,
    "title": "Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009",
@@ -9431,7 +9431,7 @@
   },
   {
    "slug": "511-3",
-   "path": "511-3",
+   "path": "5/511-3",
    "id": "GS GS 29, 1007",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -9452,7 +9452,7 @@
   },
   {
    "slug": "511-3-a1",
-   "path": "511-3-a1",
+   "path": "5/511-3-a1",
    "id": "GS GS 2014/020",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Änderung des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -9473,7 +9473,7 @@
   },
   {
    "slug": "511-5",
-   "path": "511-5",
+   "path": "5/511-5",
    "id": "GS GS 28, 197",
    "eli": null,
    "title": "Konkordat vom 25. Juni 2003 über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch",
@@ -9494,7 +9494,7 @@
   },
   {
    "slug": "511-12",
-   "path": "511-12",
+   "path": "5/511-12",
    "id": "GS GS 30, 787",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend die zuständige Behörde gemäss Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz",
@@ -9515,7 +9515,7 @@
   },
   {
    "slug": "511-61-ikapol",
-   "path": "511-61-ikapol",
+   "path": "5/511-61-ikapol",
    "id": "GS GS 28, 929",
    "eli": null,
    "title": "Vereinbarung über die interkantonalen Polizeieinsätze",
@@ -9536,7 +9536,7 @@
   },
   {
    "slug": "511-74",
-   "path": "511-74",
+   "path": "5/511-74",
    "id": "GS GS 30, 267",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zürich und Zug über die Ausübung der Polizeidienste auf der Nationalstrasse A4, Zürich-Luzern, zwischen dem Anschluss Affoltern am Albis und der Verzweigung Blegi (A4/A4a)",
@@ -9557,7 +9557,7 @@
   },
   {
    "slug": "511-75",
-   "path": "511-75",
+   "path": "5/511-75",
    "id": "GS GS 2022/052",
    "eli": null,
    "title": "Verwaltungsvereinbarung zwischen den Kantonen Schwyz und Zug über die Ausübung der Seepolizeiaufgaben auf dem Zugersee",
@@ -9578,7 +9578,7 @@
   },
   {
    "slug": "511-114",
-   "path": "511-114",
+   "path": "5/511-114",
    "id": "GS GS 31, 9",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Zusammenarbeit in den Bereichen Ordnungsdienst und Intervention",
@@ -9599,7 +9599,7 @@
   },
   {
    "slug": "511-115",
-   "path": "511-115",
+   "path": "5/511-115",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik",
@@ -9620,7 +9620,7 @@
   },
   {
    "slug": "511-115-a1",
-   "path": "511-115-a1",
+   "path": "5/511-115-a1",
    "id": "GS GS 30, 599",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Zusammenarbeit der kantonalen Polizeikorps im Bereich Logistik (Anhang: Artikelbezeichnung der Kleidungsstücke Einheitsuniform ZPK 2012)",
@@ -9641,7 +9641,7 @@
   },
   {
    "slug": "531-16",
-   "path": "531-16",
+   "path": "5/531-16",
    "id": "GS GS 28, 523",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen",
@@ -9662,7 +9662,7 @@
   },
   {
    "slug": "531-17-ausbildungsvereinbarung-zivilschutz",
-   "path": "531-17-ausbildungsvereinbarung-zivilschutz",
+   "path": "5/531-17-ausbildungsvereinbarung-zivilschutz",
    "id": "GS GS 28, 217",
    "eli": null,
    "title": "Verwaltungsvereinbarung betreffend gemeinsame Durchführung der Grund-, Zusatz- und Kaderausbildung sowie der Weiterbildung im Zivilschutz",
@@ -9683,7 +9683,7 @@
   },
   {
    "slug": "541-12",
-   "path": "541-12",
+   "path": "5/541-12",
    "id": "GS GS 2026/040",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Rahmenkredit für eine zukunftsgerichtete und generationenübergreifende Wasserinfrastruktur im Kanton Zug",
@@ -9704,7 +9704,7 @@
   },
   {
    "slug": "541-121-modalitaten-und-zustandigkeiten-i-s-krb-wasserinfrastruktur",
-   "path": "541-121-modalitaten-und-zustandigkeiten-i-s-krb-wasserinfrastruktur",
+   "path": "5/541-121-modalitaten-und-zustandigkeiten-i-s-krb-wasserinfrastruktur",
    "id": "GS GS 2026/049",
    "eli": null,
    "title": "Modalitäten und Zuständigkeiten i. S. Kantonsratsbeschluss betreffend Rahmenkredit für eine zukunftsgerichtete und generationenübergreifende Wasserinfrastruktur im Kanton Zug vom 30. April 2026",
@@ -9725,7 +9725,7 @@
   },
   {
    "slug": "542-12",
-   "path": "542-12",
+   "path": "5/542-12",
    "id": "GS GS 27, 427",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend sofortige Hilfeleistungen bei Katastrophen und Kriegen",
@@ -9746,7 +9746,7 @@
   },
   {
    "slug": "613-11",
-   "path": "613-11",
+   "path": "6/613-11",
    "id": "GS GS 2020/031",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2020 im Zusammenhang mit COVID-19 (Stützungsfonds; Kredit für die kantonale Verwaltung und die Gerichte)",
@@ -9767,7 +9767,7 @@
   },
   {
    "slug": "613-12",
-   "path": "613-12",
+   "path": "6/613-12",
    "id": "GS GS 2020/062",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2021–2023 für die individuelle Prämienverbilligung in der Krankenpflegeversicherung (COVID-19)",
@@ -9788,7 +9788,7 @@
   },
   {
    "slug": "613-13",
-   "path": "613-13",
+   "path": "6/613-13",
    "id": "GS GS 2020/063",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Kreditausfallgarantie zugunsten der Zuger Kantonalbank und weiterer Banken im Kanton Zug infolge des Coronavirus (COVID-19-Kreditausfallgarantie)",
@@ -9809,7 +9809,7 @@
   },
   {
    "slug": "613-14",
-   "path": "613-14",
+   "path": "6/613-14",
    "id": "GS GS 2020/064",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Bürgschaft zur Sicherung von Bankkrediten an qualifizierte Startup-Unternehmen (COVID-19-Startup-Bürgschaft)",
@@ -9830,7 +9830,7 @@
   },
   {
    "slug": "613-15",
-   "path": "613-15",
+   "path": "6/613-15",
    "id": "GS GS 2020/080",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Nachtragskredit Nr. 3 zum Budget 2020 und Nachtragskredit Nr. 1 zum Budget 2021 im Zusammenhang mit Covid-19 (Kredit für die kantonale Verwaltung und die Gerichte)",
@@ -9851,7 +9851,7 @@
   },
   {
    "slug": "613-16-covid-19-hartefalle",
-   "path": "613-16-covid-19-hartefalle",
+   "path": "6/613-16-covid-19-hartefalle",
    "id": "GS GS 2021/010",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie",
@@ -9872,7 +9872,7 @@
   },
   {
    "slug": "613-17-covid-19-hartefalle",
-   "path": "613-17-covid-19-hartefalle",
+   "path": "6/613-17-covid-19-hartefalle",
    "id": "GS GS 2021/044",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie",
@@ -9893,7 +9893,7 @@
   },
   {
    "slug": "613-18",
-   "path": "613-18",
+   "path": "6/613-18",
    "id": "GS GS 2022/014",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Nachtragskredit Nr. 1 zum Budget 2022 im Zusammenhang mit Covid-19 (Kredit für die kantonale Verwaltung und die Gerichte)",
@@ -9914,7 +9914,7 @@
   },
   {
    "slug": "613-19",
-   "path": "613-19",
+   "path": "6/613-19",
    "id": "GS GS 2025/012",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Genehmigung vorgezogener Budgetkredite 2026 und 2027 für die Vergütung von stationären Spitalbehandlungen",
@@ -9935,7 +9935,7 @@
   },
   {
    "slug": "614-11-krb-ntc",
-   "path": "614-11-krb-ntc",
+   "path": "6/614-11-krb-ntc",
    "id": "GS GS 2022/032",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus des Nationalen Testinstituts für Cybersicherheit NTC",
@@ -9956,7 +9956,7 @@
   },
   {
    "slug": "614-12-krb-itsec4kmu",
-   "path": "614-12-krb-itsec4kmu",
+   "path": "6/614-12-krb-itsec4kmu",
    "id": "GS GS 2022/033",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus einer zentralen Informations- und Anlaufstelle für KMU im Kontext der Cybersicherheit (ITSec4KMU)",
@@ -9977,7 +9977,7 @@
   },
   {
    "slug": "614-13",
-   "path": "614-13",
+   "path": "6/614-13",
    "id": "GS GS 2022/056",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Baurechtsvertrag für das Grundstück Nr. 1412, Artherstrasse, Zug",
@@ -9998,7 +9998,7 @@
   },
   {
    "slug": "614-14-krb-blockchain-zug",
-   "path": "614-14-krb-blockchain-zug",
+   "path": "6/614-14-krb-blockchain-zug",
    "id": "GS GS 2024/032",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Aufbaus der «Blockchain Zug – Joint Research Initiative»",
@@ -10019,7 +10019,7 @@
   },
   {
    "slug": "614-15-krb-eth-ntc",
-   "path": "614-15-krb-eth-ntc",
+   "path": "6/614-15-krb-eth-ntc",
    "id": "GS GS 2026/053",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Finanzierung einer langfristigen Forschungszusammenarbeit in den Bereichen Cybersicherheit und künstliche Intelligenz (KI) zwischen der Eidgenössischen Technischen Hochschule (ETH) Zürich und dem Nationalen Testinstitut für Cybersicherheit (NTC) in Zug",
@@ -10040,7 +10040,7 @@
   },
   {
    "slug": "614-16-krb-kompetenzzentrum-und-strategische-partnerschaft-cybersicherheit",
-   "path": "614-16-krb-kompetenzzentrum-und-strategische-partnerschaft-cybersicherheit",
+   "path": "6/614-16-krb-kompetenzzentrum-und-strategische-partnerschaft-cybersicherheit",
    "id": "GS GS 2026/054",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Finanzierung der Konzeption, der Umsetzung und des Betriebs eines kantonalen Kompetenzzentrums für Cybersicherheit (KKC) sowie einer strategischen Partnerschaft mit der Eidgenössischen Technischen Hochschule (ETH) Zürich und der Hochschule Luzern (HSLU) im Bereich Cybersicherheit",
@@ -10061,7 +10061,7 @@
   },
   {
    "slug": "632-2",
-   "path": "632-2",
+   "path": "6/632-2",
    "id": "GS GS 2023/075",
    "eli": null,
    "title": "Kantonsratsbeschluss über den Solidaritätsbeitrag des Kantons an die Einwohnergemeinden im Rahmen der Änderung des Steuergesetzes, achtes Revisionspaket",
@@ -10082,7 +10082,7 @@
   },
   {
    "slug": "633-1",
-   "path": "633-1",
+   "path": "6/633-1",
    "id": "GS GS 17, 537",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen",
@@ -10103,7 +10103,7 @@
   },
   {
    "slug": "641-1-verwaltungsgebuhrentarif",
-   "path": "641-1-verwaltungsgebuhrentarif",
+   "path": "6/641-1-verwaltungsgebuhrentarif",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen",
@@ -10124,7 +10124,7 @@
   },
   {
    "slug": "641-7-strassengebuhrentarif",
-   "path": "641-7-strassengebuhrentarif",
+   "path": "6/641-7-strassengebuhrentarif",
    "id": "GS GS 26, 333",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gebühren für die besondere Inanspruchnahme von Kantonsstrassen",
@@ -10145,7 +10145,7 @@
   },
   {
    "slug": "651-2",
-   "path": "651-2",
+   "path": "6/651-2",
    "id": "GS GS 27, 717",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung einer Erhöhung des Aktienkapitals der Zuger Kantonalbank",
@@ -10166,7 +10166,7 @@
   },
   {
    "slug": "651-2-a1",
-   "path": "651-2-a1",
+   "path": "6/651-2-a1",
    "id": "GS GS 27, 717",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Genehmigung einer Erhöhung des Aktienkapitals der Zuger Kantonalbank (Anhang: Beschluss über die Erhöhung des Aktienkapitals der Zuger Kantonalbank)",
@@ -10187,7 +10187,7 @@
   },
   {
    "slug": "651-31",
-   "path": "651-31",
+   "path": "6/651-31",
    "id": "GS GS 29, 911",
    "eli": null,
    "title": "Anforderungsprofil für die vom Kanton delegierten Mitglieder des Bankrates der Zuger Kantonalbank",
@@ -10208,7 +10208,7 @@
   },
   {
    "slug": "661-1",
-   "path": "661-1",
+   "path": "6/661-1",
    "id": "GS GS 20, 572",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -10229,7 +10229,7 @@
   },
   {
    "slug": "671-1",
-   "path": "671-1",
+   "path": "6/671-1",
    "id": "GS GS 2026/021",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Darlehen an die Zugerland Verkehrsbetriebe AG zur Finanzierung der Ersatzbeschaffung und der Umrüstung der Fahrzeugflotte auf einen CO₂-neutralen Betrieb",
@@ -10250,7 +10250,7 @@
   },
   {
    "slug": "671-2-krb-darlehen-iszl",
-   "path": "671-2-krb-darlehen-iszl",
+   "path": "6/671-2-krb-darlehen-iszl",
    "id": "GS GS 2026/045",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Darlehen an die Stiftung The International School of Zug and Luzern (ISZL) zur Finanzierung der Schulraumerweiterung",
@@ -10271,7 +10271,7 @@
   },
   {
    "slug": "711-9",
-   "path": "711-9",
+   "path": "7/711-9",
    "id": "GS GS 30, 337",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Landerwerb für kantonale Bauvorhaben in der Landwirtschaftszone",
@@ -10292,7 +10292,7 @@
   },
   {
    "slug": "721-7-ivhb",
-   "path": "721-7-ivhb",
+   "path": "7/721-7-ivhb",
    "id": "GS GS 2018/057",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -10313,7 +10313,7 @@
   },
   {
    "slug": "721-52-ivob",
-   "path": "721-52-ivob",
+   "path": "7/721-52-ivob",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -10334,7 +10334,7 @@
   },
   {
    "slug": "721-253",
-   "path": "721-253",
+   "path": "7/721-253",
    "id": "GS GS 2017/007",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Verfahren für die Planung von kantonalen Hochbauten",
@@ -10355,7 +10355,7 @@
   },
   {
    "slug": "732-2",
-   "path": "732-2",
+   "path": "7/732-2",
    "id": null,
    "eli": null,
    "title": "Zweckverband der Zuger Einwohnergemeinden für die Bewirtschaftung von Abfällen (ZEBA) – Verbandsordnung",
@@ -10376,7 +10376,7 @@
   },
   {
    "slug": "732-4",
-   "path": "732-4",
+   "path": "7/732-4",
    "id": "GS GS 18, 481",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Einrichtung einer zentralen Kehrichtdeponie bei der Baarburg",
@@ -10397,7 +10397,7 @@
   },
   {
    "slug": "740-16-krb-energiebeitrage-ii",
-   "path": "740-16-krb-energiebeitrage-ii",
+   "path": "7/740-16-krb-energiebeitrage-ii",
    "id": "GS GS 30, 401",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend zweiten Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf",
@@ -10418,7 +10418,7 @@
   },
   {
    "slug": "740-17",
-   "path": "740-17",
+   "path": "7/740-17",
    "id": "GS GS 2023/036",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Rahmenkredit für ein Programm 2023 bis 2032 zur Förderung von Massnahmen zur Senkung des Energieverbrauchs und der CO2-Emissionen in bestehenden Gebäuden",
@@ -10439,7 +10439,7 @@
   },
   {
    "slug": "741-1-etzelwerkkonzession",
-   "path": "741-1-etzelwerkkonzession",
+   "path": "7/741-1-etzelwerkkonzession",
    "id": "GS GS 12, 413",
    "eli": null,
    "title": "Vertrag zwischen den Kantonen Zürich, Schwyz und Zug einerseits und den Schweizerischen Bundesbahnen anderseits über die Ausnützung der Wasserkräfte der Sihl beim Etzel",
@@ -10460,7 +10460,7 @@
   },
   {
    "slug": "741-3",
-   "path": "741-3",
+   "path": "7/741-3",
    "id": "GS GS 2020/047",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Ablösung des NOK-Gründungsvertrags durch einen Aktionärbindungsvertrag der Aktionäre der Axpo Holding AG",
@@ -10481,7 +10481,7 @@
   },
   {
    "slug": "751-12",
-   "path": "751-12",
+   "path": "7/751-12",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss über das Strassenbauprogramm 2023–2030",
@@ -10502,7 +10502,7 @@
   },
   {
    "slug": "751-12-a1",
-   "path": "751-12-a1",
+   "path": "7/751-12-a1",
    "id": "GS GS 2023/027",
    "eli": null,
    "title": "Kantonsratsbeschluss über das Strassenbauprogramm 2023–2030 (Anhang 1: Kostenkatalog Fixbeträge Umbuchung von Spezialfinanzierung in die Verwaltungsrechnung)",
@@ -10523,7 +10523,7 @@
   },
   {
    "slug": "751-41",
-   "path": "751-41",
+   "path": "7/751-41",
    "id": "GS GS 2016/011",
    "eli": null,
    "title": "Vereinbarung zwischen den Kantonen Zug und Aargau über die Durchführung von amtlichen, periodischen Nachprüfungen von Fahrzeugen",
@@ -10544,7 +10544,7 @@
   },
   {
    "slug": "751-51",
-   "path": "751-51",
+   "path": "7/751-51",
    "id": "GS GS 2023/049",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Genehmigung des Generellen Projekts «Umfahrung Unterägeri»",
@@ -10565,7 +10565,7 @@
   },
   {
    "slug": "751-52",
-   "path": "751-52",
+   "path": "7/751-52",
    "id": "GS GS 2023/050",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Genehmigung des Generellen Projekts «Umfahrung Zug»",
@@ -10586,7 +10586,7 @@
   },
   {
    "slug": "751-161",
-   "path": "751-161",
+   "path": "7/751-161",
    "id": "GS Nicht in GS (SH I, 292)",
    "eli": null,
    "title": "Übereinkommen zwischen dem Kanton Zug, vertreten durch die hohe Regierung, und der Einwohner-Gemeinde Baar, vertreten durch den Einwohnerrat Baar, betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgass-Kanalisation, sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndamm-Kanalisation und Weiterführung der Dorf- und Bahndamm-Kanalisation in die Lorze",
@@ -10607,7 +10607,7 @@
   },
   {
    "slug": "751-162",
-   "path": "751-162",
+   "path": "7/751-162",
    "id": "GS GS 17, 178",
    "eli": null,
    "title": "Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse",
@@ -10628,7 +10628,7 @@
   },
   {
    "slug": "751-314",
-   "path": "751-314",
+   "path": "7/751-314",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Festlegung der Bahnhaltestellen und der Knotenpunkte des öffentlichen Verkehrs",
@@ -10649,7 +10649,7 @@
   },
   {
    "slug": "751-315",
-   "path": "751-315",
+   "path": "7/751-315",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden am Aktienkapital der Zugerland Verkehrsbetriebe AG",
@@ -10670,7 +10670,7 @@
   },
   {
    "slug": "751-316",
-   "path": "751-316",
+   "path": "7/751-316",
    "id": "GS GS 31, 403",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Darlehen an die SBB zur teilweisen Vorfinanzierung der Durchmesserlinie Zürich",
@@ -10691,7 +10691,7 @@
   },
   {
    "slug": "811-15",
-   "path": "811-15",
+   "path": "8/811-15",
    "id": "GS GS 28, 147",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur",
@@ -10712,7 +10712,7 @@
   },
   {
    "slug": "821-16",
-   "path": "821-16",
+   "path": "8/821-16",
    "id": "GS GS 2015/050",
    "eli": null,
    "title": "Vereinbarung über die Zusammenarbeit im Bereich des Koordinierten Sanitätsdienstes zwischen den Kantonen Luzern, Uri, Schwyz, Nidwalden, Obwalden, Zug und Tessin",
@@ -10733,7 +10733,7 @@
   },
   {
    "slug": "821-17",
-   "path": "821-17",
+   "path": "8/821-17",
    "id": "GS GS 28, 337",
    "eli": null,
    "title": "Meldestelle gemäss Art. 10 Abs. 2 des Sterilisationsgesetzes Verfügung der Gesundheitsdirektion",
@@ -10754,7 +10754,7 @@
   },
   {
    "slug": "822-2",
-   "path": "822-2",
+   "path": "8/822-2",
    "id": "GS GS 2025/043",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Unterstützung des ärztlichen Notfalldienstes",
@@ -10775,7 +10775,7 @@
   },
   {
    "slug": "822-6",
-   "path": "822-6",
+   "path": "8/822-6",
    "id": "GS GS 30, 231",
    "eli": null,
    "title": "Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK)",
@@ -10796,7 +10796,7 @@
   },
   {
    "slug": "824-26-geblmk",
-   "path": "824-26-geblmk",
+   "path": "8/824-26-geblmk",
    "id": "GS GS 28, 585",
    "eli": null,
    "title": "Gebührentarif für die Lebensmittelkontrolle",
@@ -10817,7 +10817,7 @@
   },
   {
    "slug": "824-27",
-   "path": "824-27",
+   "path": "8/824-27",
    "id": "GS GS 31, 681",
    "eli": null,
    "title": "Gebührentarif für die Schlachttier- und Fleischkontrolle",
@@ -10838,7 +10838,7 @@
   },
   {
    "slug": "826-14",
-   "path": "826-14",
+   "path": "8/826-14",
    "id": "GS GS 22, 13",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug",
@@ -10859,7 +10859,7 @@
   },
   {
    "slug": "826-14-a1",
-   "path": "826-14-a1",
+   "path": "8/826-14-a1",
    "id": "GS GS 22, 13",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug (Anhang: Vertrag betreffend Abtretung des Bürgerspitals und der Schwesternschule am Bürgerspital Zug)",
@@ -10880,7 +10880,7 @@
   },
   {
    "slug": "826-153",
-   "path": "826-153",
+   "path": "8/826-153",
    "id": "GS GS 26, 143",
    "eli": null,
    "title": "Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens",
@@ -10901,7 +10901,7 @@
   },
   {
    "slug": "826-153-a1",
-   "path": "826-153-a1",
+   "path": "8/826-153-a1",
    "id": "GS GS 26, 143",
    "eli": null,
    "title": "Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang)",
@@ -10922,7 +10922,7 @@
   },
   {
    "slug": "826-154-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "826-154-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "8/826-154-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "GS GS 2022/027",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen vom 20. November 2014",
@@ -10943,7 +10943,7 @@
   },
   {
    "slug": "826-154-a1-weiterbildungsfinanzierungsvereinbarung-wfv",
-   "path": "826-154-a1-weiterbildungsfinanzierungsvereinbarung-wfv",
+   "path": "8/826-154-a1-weiterbildungsfinanzierungsvereinbarung-wfv",
    "id": "GS GS 2022/031",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die kantonalen Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung und deren Ausgleich unter den Kantonen",
@@ -10964,7 +10964,7 @@
   },
   {
    "slug": "826-162-psychiatriekonkordat",
-   "path": "826-162-psychiatriekonkordat",
+   "path": "8/826-162-psychiatriekonkordat",
    "id": "GS GS 22, 397",
    "eli": null,
    "title": "Konkordat der Kantone Uri, Schwyz und Zug betreffend die psychiatrische Versorgung",
@@ -10985,7 +10985,7 @@
   },
   {
    "slug": "826-162-a2",
-   "path": "826-162-a2",
+   "path": "8/826-162-a2",
    "id": "GS GS 2017/023",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zum totalrevidierten Psychiatriekonkordat",
@@ -11006,7 +11006,7 @@
   },
   {
    "slug": "826-192",
-   "path": "826-192",
+   "path": "8/826-192",
    "id": null,
    "eli": null,
    "title": "Gebührentarif für die Benützung des Rettungsdienstes",
@@ -11027,7 +11027,7 @@
   },
   {
    "slug": "826-192-2",
-   "path": "826-192-2",
+   "path": "8/826-192-2",
    "id": "GS GS 28, 21",
    "eli": null,
    "title": "Gebührentarif des Rettungsdienstes für Hilfeleistungseinsätze ohne medizinische Versorgung bei Alarmierung über das Notrufsystem des Schweizerischen Roten Kreuzes",
@@ -11048,7 +11048,7 @@
   },
   {
    "slug": "826-192-3-gebuhrentarif-zusatzaufwendungen-rdz",
-   "path": "826-192-3-gebuhrentarif-zusatzaufwendungen-rdz",
+   "path": "8/826-192-3-gebuhrentarif-zusatzaufwendungen-rdz",
    "id": "GS GS 2015/075",
    "eli": null,
    "title": "Gebührentarif für Zusatzaufwendungen bei der Benützung des Rettungsdienstes (Material, Administration, Reinigung)",
@@ -11069,7 +11069,7 @@
   },
   {
    "slug": "831-51",
-   "path": "831-51",
+   "path": "8/831-51",
    "id": "GS GS 27, 379",
    "eli": null,
    "title": "Regierungsratsbeschluss über den Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis",
@@ -11090,7 +11090,7 @@
   },
   {
    "slug": "831-52",
-   "path": "831-52",
+   "path": "8/831-52",
    "id": "GS GS 22, 579",
    "eli": null,
    "title": "Regierungsratsbeschluss über den Normalarbeitsvertrag Privathaushalt",
@@ -11111,7 +11111,7 @@
   },
   {
    "slug": "831-511",
-   "path": "831-511",
+   "path": "8/831-511",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis",
@@ -11132,7 +11132,7 @@
   },
   {
    "slug": "831-521-nav-privathaushalt",
-   "path": "831-521-nav-privathaushalt",
+   "path": "8/831-521-nav-privathaushalt",
    "id": null,
    "eli": null,
    "title": "Normalarbeitsvertrag Privathaushalt",
@@ -11153,7 +11153,7 @@
   },
   {
    "slug": "831-521-a1",
-   "path": "831-521-a1",
+   "path": "8/831-521-a1",
    "id": "GS GS 22, 579",
    "eli": null,
    "title": "Normalarbeitsvertrag Privathaushalt (Anhang)",
@@ -11174,7 +11174,7 @@
   },
   {
    "slug": "834-25",
-   "path": "834-25",
+   "path": "8/834-25",
    "id": "GS GS 29, 388",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Unterstützung von Institutionen zur Betreuung ausländischer Arbeitskräfte",
@@ -11195,7 +11195,7 @@
   },
   {
    "slug": "841-8",
-   "path": "841-8",
+   "path": "8/841-8",
    "id": "GS GS 26, 859",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Abgabe des Verbundabonnements «Zuger Pass» an IV-Bezügerinnen und -Bezüger sowie an blinde und sehbehinderte Personen",
@@ -11216,7 +11216,7 @@
   },
   {
    "slug": "841-12",
-   "path": "841-12",
+   "path": "8/841-12",
    "id": "GS GS 30, 581",
    "eli": null,
    "title": "Verfügung über die Verwaltungskostenbeiträge der Ausgleichskasse Zug",
@@ -11237,7 +11237,7 @@
   },
   {
    "slug": "843-1",
-   "path": "843-1",
+   "path": "8/843-1",
    "id": "GS GS 17, 43",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend den Vollzug des Bundesgesetzes über die Erwerbsausfallentschädigungen an Wehrpflichtige (Erwerbsersatzordnung)",
@@ -11258,7 +11258,7 @@
   },
   {
    "slug": "844-413",
-   "path": "844-413",
+   "path": "8/844-413",
    "id": "GS GS 26, 579",
    "eli": null,
    "title": "Vereinbarung zwischen dem Kanton St. Gallen und dem Kanton Zug über die Zuständigkeit der Familienausgleichskassen",
@@ -11279,7 +11279,7 @@
   },
   {
    "slug": "851-213",
-   "path": "851-213",
+   "path": "8/851-213",
    "id": "GS GS 30, 545",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Rahmenkredit für die Förderung von preisgünstigem Wohnraum",
@@ -11300,7 +11300,7 @@
   },
   {
    "slug": "851-214",
-   "path": "851-214",
+   "path": "8/851-214",
    "id": "GS GS 2026/022",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Rahmenkredit für die Förderung von preisgünstigem Wohnraum",
@@ -11321,7 +11321,7 @@
   },
   {
    "slug": "861-51",
-   "path": "861-51",
+   "path": "8/861-51",
    "id": null,
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) und die redaktionelle Anpassung des Schulgesetzes vom 27. September 1990",
@@ -11342,7 +11342,7 @@
   },
   {
    "slug": "861-52-ivse",
-   "path": "861-52-ivse",
+   "path": "8/861-52-ivse",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung für Soziale Einrichtungen",
@@ -11363,7 +11363,7 @@
   },
   {
    "slug": "861-52-a1-ivse",
-   "path": "861-52-a1-ivse",
+   "path": "8/861-52-a1-ivse",
    "id": "GS GS 28, 909",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 1: Inkrafttreten der IVSE)",
@@ -11384,7 +11384,7 @@
   },
   {
    "slug": "861-52-a2-ivse",
-   "path": "861-52-a2-ivse",
+   "path": "8/861-52-a2-ivse",
    "id": "GS GS 28, 909",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 2: Abkürzungen)",
@@ -11405,7 +11405,7 @@
   },
   {
    "slug": "861-52-a3-ivse",
-   "path": "861-52-a3-ivse",
+   "path": "8/861-52-a3-ivse",
    "id": "GS GS 28, 909",
    "eli": null,
    "title": "Interkantonale Vereinbarung für Soziale Einrichtungen (Anhang 3: Liste der Vereinbarungskantone mit den Bereichen, für die der Beitritt gilt)",
@@ -11426,7 +11426,7 @@
   },
   {
    "slug": "861-421",
-   "path": "861-421",
+   "path": "8/861-421",
    "id": "GS GS 2019/009",
    "eli": null,
    "title": "Minimalstandards für die Ausgestaltung der Räumlichkeiten in Asylunterkünften",
@@ -11447,7 +11447,7 @@
   },
   {
    "slug": "861-512-a1-lbbv-anhang",
-   "path": "861-512-a1-lbbv-anhang",
+   "path": "8/861-512-a1-lbbv-anhang",
    "id": "GS GS 2023/066",
    "eli": null,
    "title": "Anhang zur Verordnung über Leistungen für Menschen mit Behinderung und Betreuungsbedarf",
@@ -11468,7 +11468,7 @@
   },
   {
    "slug": "868-4",
-   "path": "868-4",
+   "path": "8/868-4",
    "id": "GS GS 25, 741",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Aufhebung des Gesetzes über die Ausrichtung von Kantonsbeiträgen an Altersbauten",
@@ -11489,7 +11489,7 @@
   },
   {
    "slug": "868-7",
-   "path": "868-7",
+   "path": "8/868-7",
    "id": "GS GS 19, 461",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beteiligung des Kantons an der «Stiftung Eichholz»",
@@ -11510,7 +11510,7 @@
   },
   {
    "slug": "868-73",
-   "path": "868-73",
+   "path": "8/868-73",
    "id": "GS GS 21, 107",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Gewährung eines Baubeitrages an die Kolonie Herdern",
@@ -11531,7 +11531,7 @@
   },
   {
    "slug": "913-1",
-   "path": "913-1",
+   "path": "9/913-1",
    "id": "GS GS 26, 587",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Vergabe von Innovationspreisen im Wirtschaftsbereich",
@@ -11552,7 +11552,7 @@
   },
   {
    "slug": "913-2",
-   "path": "913-2",
+   "path": "9/913-2",
    "id": "GS GS 31, 213",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beteiligung des Kantons an Innovationsförderungsmassnahmen",
@@ -11573,7 +11573,7 @@
   },
   {
    "slug": "913-3-krb-dekarbonisierung",
-   "path": "913-3-krb-dekarbonisierung",
+   "path": "9/913-3-krb-dekarbonisierung",
    "id": "GS GS 2023/003",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug zur Unterstützung des Innovationsprojekts «Zuger Initiative zur Dekarbonisierung der Industrie»",
@@ -11594,7 +11594,7 @@
   },
   {
    "slug": "913-4",
-   "path": "913-4",
+   "path": "9/913-4",
    "id": "GS GS 2023/008",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitrag des Kantons Zug an die Initiative «Klima-Charta Zug»",
@@ -11615,7 +11615,7 @@
   },
   {
    "slug": "913-5",
-   "path": "913-5",
+   "path": "9/913-5",
    "id": "GS GS 29, 573",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Verlängerung des Forschungsbeitrags an das Micro Center Central Switzerland (MCCS)",
@@ -11636,7 +11636,7 @@
   },
   {
    "slug": "913-52",
-   "path": "913-52",
+   "path": "9/913-52",
    "id": "GS GS 31, 101",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beiträge an das Micro Center Central-Switzerland",
@@ -11657,7 +11657,7 @@
   },
   {
    "slug": "914-1",
-   "path": "914-1",
+   "path": "9/914-1",
    "id": "GS GS 29, 169",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend den Beitritt zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (IRV)",
@@ -11678,7 +11678,7 @@
   },
   {
    "slug": "914-2-rahmenvereinbarung-irv",
-   "path": "914-2-rahmenvereinbarung-irv",
+   "path": "9/914-2-rahmenvereinbarung-irv",
    "id": "GS GS 29, 171",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -11699,7 +11699,7 @@
   },
   {
    "slug": "916-22",
-   "path": "916-22",
+   "path": "9/916-22",
    "id": "GS GS 30, 243",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt des Kantons Zug zur Stiftung Greater Zurich Area",
@@ -11720,7 +11720,7 @@
   },
   {
    "slug": "916-33",
-   "path": "916-33",
+   "path": "9/916-33",
    "id": "GS GS 30, 245",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt des Kantons Zug zum Verein Metropolitanraum Zürich",
@@ -11741,7 +11741,7 @@
   },
   {
    "slug": "922-513",
-   "path": "922-513",
+   "path": "9/922-513",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Ausrichtung von Beiträgen zur Sanierung landwirtschaftlicher Kleinbetriebe",
@@ -11762,7 +11762,7 @@
   },
   {
    "slug": "924-21",
-   "path": "924-21",
+   "path": "9/924-21",
    "id": "GS GS 28, 753",
    "eli": null,
    "title": "Verwaltungsvereinbarung der Kantone Schwyz, Nidwalden und Zug über die Organisation und die Zusammenarbeit im Rahmen des Kontrolldienstes im Bereich des ökologischen Leistungsnachweises und der Label",
@@ -11783,7 +11783,7 @@
   },
   {
    "slug": "924-111",
-   "path": "924-111",
+   "path": "9/924-111",
    "id": null,
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beiträge für die Umstellung auf biologischen Landbau",
@@ -11804,7 +11804,7 @@
   },
   {
    "slug": "924-113",
-   "path": "924-113",
+   "path": "9/924-113",
    "id": "GS GS 27, 241",
    "eli": null,
    "title": "Verfügung betreffend kantonale Hangbeiträge",
@@ -11825,7 +11825,7 @@
   },
   {
    "slug": "932-111",
-   "path": "932-111",
+   "path": "9/932-111",
    "id": "GS GS 2020/025",
    "eli": null,
    "title": "Jagdbetriebsvorschriften 2026/2027",
@@ -11846,7 +11846,7 @@
   },
   {
    "slug": "933-11",
-   "path": "933-11",
+   "path": "9/933-11",
    "id": "GS GS 19, 727",
    "eli": null,
    "title": "Konkordat über die Fischerei im Zugersee",
@@ -11867,7 +11867,7 @@
   },
   {
    "slug": "933-14",
-   "path": "933-14",
+   "path": "9/933-14",
    "id": "GS GS 15, 575",
    "eli": null,
    "title": "Übereinkunft zwischen den Kantonen Zürich und Zug über die Fischerei im zürcherisch-zugerischen Grenzabschnitt der Sihl",
@@ -11888,7 +11888,7 @@
   },
   {
    "slug": "933-15",
-   "path": "933-15",
+   "path": "9/933-15",
    "id": "GS GS 17, 509",
    "eli": null,
    "title": "Übereinkommen betreffend die Fischerei im luzernisch-zugerischen Grenzabschnitt des Aabaches",
@@ -11909,7 +11909,7 @@
   },
   {
    "slug": "933-111",
-   "path": "933-111",
+   "path": "9/933-111",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee",
@@ -11930,7 +11930,7 @@
   },
   {
    "slug": "933-141",
-   "path": "933-141",
+   "path": "9/933-141",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen über die Ausübung der Fischerei in der zürcherisch-zugerischen Grenzstrecke der Sihl",
@@ -11951,7 +11951,7 @@
   },
   {
    "slug": "933-281",
-   "path": "933-281",
+   "path": "9/933-281",
    "id": "GS GS 20, 645",
    "eli": null,
    "title": "Kantonsratsbeschluss über die Neuordnung der Fischereirechte an der Lorze zwischen Jöchler und Zugersee",
@@ -11972,7 +11972,7 @@
   },
   {
    "slug": "942-12-messwesen-vereinbarung",
-   "path": "942-12-messwesen-vereinbarung",
+   "path": "9/942-12-messwesen-vereinbarung",
    "id": "GS GS 29, 791",
    "eli": null,
    "title": "Verwaltungsvereinbarung über die Zusammenarbeit im Bereich Messwesen",
@@ -11993,7 +11993,7 @@
   },
   {
    "slug": "942-22-ivth",
-   "path": "942-22-ivth",
+   "path": "9/942-22-ivth",
    "id": "GS GS 27, 91",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -12014,7 +12014,7 @@
   },
   {
    "slug": "942-43-a1",
-   "path": "942-43-a1",
+   "path": "9/942-43-a1",
    "id": "GS GS 2020/087",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zum Gesamtschweizerischen Geldspielkonkordat (GSK) vom 20. Mai 2019",
@@ -12035,7 +12035,7 @@
   },
   {
    "slug": "942-45-a1",
-   "path": "942-45-a1",
+   "path": "9/942-45-a1",
    "id": "GS GS 2020/094",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen (IKV 2020) vom 20. Mai 2019",
@@ -12056,7 +12056,7 @@
   },
   {
    "slug": "943-12",
-   "path": "943-12",
+   "path": "9/943-12",
    "id": "GS GS 25, 253",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend das Auflage- und Einspracheverfahren bei Gesuchen um generell längere Öffnungszeiten im Gastgewerbe",
@@ -12077,7 +12077,7 @@
   },
   {
    "slug": "1021-001",
-   "path": "1021-001",
+   "path": "1/1021-001",
    "id": "GS GS 2018/003",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und Erweiterung des Ausbildungszentrums Schönau auf dem GS 2257, Lorzenstrasse 4, Cham",
@@ -12098,7 +12098,7 @@
   },
   {
    "slug": "1021-002",
-   "path": "1021-002",
+   "path": "1/1021-002",
    "id": "GS GS 2018/004",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Ersatz und Erweiterung der übergeordneten Kommunikation und Leittechnik für Betriebs- und Sicherheitsausrüstungen der Kantonsstrassen",
@@ -12119,7 +12119,7 @@
   },
   {
    "slug": "1021-003",
-   "path": "1021-003",
+   "path": "1/1021-003",
    "id": "GS GS 2018/035",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Sanierung Sihlbruggstrasse (KS P), Abschnitt Knoten Industrie–Knoten Blatt, einschliesslich eines Radstreifens bergwärts, Gemeinde Neuheim",
@@ -12140,7 +12140,7 @@
   },
   {
    "slug": "1021-004",
-   "path": "1021-004",
+   "path": "1/1021-004",
    "id": "GS GS 2019/018",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für Instandsetzung und Umbau des Theilerhauses an der Hofstrasse, Zug",
@@ -12161,7 +12161,7 @@
   },
   {
    "slug": "1021-005",
-   "path": "1021-005",
+   "path": "1/1021-005",
    "id": "GS GS 2019/031",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Investitionsbeitrag und Bürgschaft für den neuen Hauptstützpunkt der Zugerland Verkehrsbetriebe AG und die damit verbundenen Landgeschäfte sowie betreffend Darlehen für die Finanzierung des Neubaus und Objektkredit für den Mieterausbau für den Rettungsdienst und die kantonale Verwaltung im Neubau auf dem Areal An der Aa, Zug",
@@ -12182,7 +12182,7 @@
   },
   {
    "slug": "1021-006",
-   "path": "1021-006",
+   "path": "1/1021-006",
    "id": "GS GS 2019/032",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Ausbau Hinterburgmülibach, Gemeinde Neuheim",
@@ -12203,7 +12203,7 @@
   },
   {
    "slug": "1021-007",
-   "path": "1021-007",
+   "path": "1/1021-007",
    "id": "GS GS 2019/040",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt Sanierung Sihlbruggstrasse (KS P), Abschnitt «Knoten Sand AG–Knoten Industrie» einschliesslich eines Radstreifens bergwärts, Gemeinde Neuheim",
@@ -12224,7 +12224,7 @@
   },
   {
    "slug": "1021-008",
-   "path": "1021-008",
+   "path": "1/1021-008",
    "id": "GS GS 2019/066",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung eines Ersatzneubaus der Durchgangsstation, Zugerstrasse 52, Steinhausen",
@@ -12245,7 +12245,7 @@
   },
   {
    "slug": "1021-009",
-   "path": "1021-009",
+   "path": "1/1021-009",
    "id": "GS GS 2020/052",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und eines Neubaus an der Hofstrasse 15, Zug",
@@ -12266,7 +12266,7 @@
   },
   {
    "slug": "1021-010",
-   "path": "1021-010",
+   "path": "1/1021-010",
    "id": "GS 1021.010",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung der Gesamtinstandsetzung mit Neubau der Justizvollzugsanstalt Bostadel, Menzingen",
@@ -12287,7 +12287,7 @@
   },
   {
    "slug": "1021-011",
-   "path": "1021-011",
+   "path": "1/1021-011",
    "id": "GS GS 2021/037",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 4, Chamer-/Zugerstrasse, Alpenblick–Kollermühle, Gemeinden Zug und Cham»",
@@ -12308,7 +12308,7 @@
   },
   {
    "slug": "1021-012",
-   "path": "1021-012",
+   "path": "1/1021-012",
    "id": "GS GS 2021/038",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 368, Drälikerstrasse, Chamerstrasse–Kanalstrasse, Gemeinde Hünenberg»",
@@ -12329,7 +12329,7 @@
   },
   {
    "slug": "1021-013",
-   "path": "1021-013",
+   "path": "1/1021-013",
    "id": "GS GS 2021/042",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit Ökoplus für die Planung und Installation von PV-Anlagen und Ladestationen",
@@ -12350,7 +12350,7 @@
   },
   {
    "slug": "1021-014",
-   "path": "1021-014",
+   "path": "1/1021-014",
    "id": "GS GS 2021/053",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 25/368, Knoten Zollhus, Gemeinde Hünenberg»",
@@ -12371,7 +12371,7 @@
   },
   {
    "slug": "1021-015",
-   "path": "1021-015",
+   "path": "1/1021-015",
    "id": "GS 2021/054",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 381, Schönenfurt–Warthstrasse (Denkmal Morgarten), Gemeinde Oberägeri»",
@@ -12392,7 +12392,7 @@
   },
   {
    "slug": "1021-016",
-   "path": "1021-016",
+   "path": "1/1021-016",
    "id": "GS GS 2021/055",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS Q, Umgestaltung Zentrum, Gemeinde Menzingen»",
@@ -12413,7 +12413,7 @@
   },
   {
    "slug": "1021-017",
-   "path": "1021-017",
+   "path": "1/1021-017",
    "id": "GS 2022/004",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Instandsetzung alte Lorzentobelbrücke, Gemeinden Baar und Menzingen»",
@@ -12434,7 +12434,7 @@
   },
   {
    "slug": "1021-018",
-   "path": "1021-018",
+   "path": "1/1021-018",
    "id": "GS GS 2023/009",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend einen Objektkredit Kostenbeteiligung Erdverkabelung auf dem Trassee zwischen den Unterwerken Sins und Langacher",
@@ -12455,7 +12455,7 @@
   },
   {
    "slug": "1021-019",
-   "path": "1021-019",
+   "path": "1/1021-019",
    "id": "GS GS 2023/021",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und den Umbau des Theilerhauses an der Hofstrasse, Zug",
@@ -12476,7 +12476,7 @@
   },
   {
    "slug": "1021-020",
-   "path": "1021-020",
+   "path": "1/1021-020",
    "id": "GS GS 2023/022",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für Soft-Massnahmen zur Förderung des Velofahrens",
@@ -12497,7 +12497,7 @@
   },
   {
    "slug": "1021-021",
-   "path": "1021-021",
+   "path": "1/1021-021",
    "id": "GS GS 2023/047",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Instandsetzung und einen Neubau an der Hofstrasse 15, Zug",
@@ -12518,7 +12518,7 @@
   },
   {
    "slug": "1021-022",
-   "path": "1021-022",
+   "path": "1/1021-022",
    "id": "GS GS 2023/053",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Realisierung eines Ersatzneubaus der Durchgangsstation, Zugerstrasse 52, Steinhausen",
@@ -12539,7 +12539,7 @@
   },
   {
    "slug": "1021-023",
-   "path": "1021-023",
+   "path": "1/1021-023",
    "id": "GS GS 2023/055",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS H, Riedmatt–Brücke A14, Gemeinden Zug und Steinhausen»",
@@ -12560,7 +12560,7 @@
   },
   {
    "slug": "1021-024",
-   "path": "1021-024",
+   "path": "1/1021-024",
    "id": "GS GS 2023/056",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 381, Talacher–Moosrank, Gemeinde Baar»",
@@ -12581,7 +12581,7 @@
   },
   {
    "slug": "1021-025",
-   "path": "1021-025",
+   "path": "1/1021-025",
    "id": "GS GS 2024/001",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung der Gesamtinstandsetzung Kantonsschule Zug",
@@ -12602,7 +12602,7 @@
   },
   {
    "slug": "1021-026",
-   "path": "1021-026",
+   "path": "1/1021-026",
    "id": "GS GS 2024/017",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS P, Knoten Blatt–Hinterburgmühle, Gemeinde Neuheim»",
@@ -12623,7 +12623,7 @@
   },
   {
    "slug": "1021-027",
-   "path": "1021-027",
+   "path": "1/1021-027",
    "id": "GS GS 2024/018",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Radstrecke 29, Unterführung SBB-Brücke Brüggli, Gemeinde Zug»",
@@ -12644,7 +12644,7 @@
   },
   {
    "slug": "1021-028",
-   "path": "1021-028",
+   "path": "1/1021-028",
    "id": "GS GS 2024/033",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 25, Ersatzneubau Brücke Seefeld, Gemeinde Walchwil»",
@@ -12665,7 +12665,7 @@
   },
   {
    "slug": "1021-029",
-   "path": "1021-029",
+   "path": "1/1021-029",
    "id": "GS GS 2024/039",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung der neuen Kantonsschule Rotkreuz und den damit verbundenen Landerwerb",
@@ -12686,7 +12686,7 @@
   },
   {
    "slug": "1021-030",
-   "path": "1021-030",
+   "path": "1/1021-030",
    "id": "GS GS 2024/040",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für eine moderne Zuger Kantonsgeschichte",
@@ -12707,7 +12707,7 @@
   },
   {
    "slug": "1021-031",
-   "path": "1021-031",
+   "path": "1/1021-031",
    "id": "GS GS 2024/045",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Ersatz Bereichsrechner Lichtsignalanlagen»",
@@ -12728,7 +12728,7 @@
   },
   {
    "slug": "1021-032",
-   "path": "1021-032",
+   "path": "1/1021-032",
    "id": "GS GS 2024/067",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung der Instandsetzung und des Umbaus «Casa Rossa» und den damit verbundenen Landerwerb in Zug",
@@ -12749,7 +12749,7 @@
   },
   {
    "slug": "1021-033",
-   "path": "1021-033",
+   "path": "1/1021-033",
    "id": "GS GS 2025/014",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS 382, Unterführung A4–Oberwil, Gemeinde Cham»",
@@ -12770,7 +12770,7 @@
   },
   {
    "slug": "1021-034",
-   "path": "1021-034",
+   "path": "1/1021-034",
    "id": "GS GS 2025/017",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung des Ersatzneubaus altes Laborgebäude, Zugerstrasse 50, Steinhausen",
@@ -12791,7 +12791,7 @@
   },
   {
    "slug": "1021-035",
-   "path": "1021-035",
+   "path": "1/1021-035",
    "id": "GS GS 2025/034",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung des Umbaus und der Instandsetzung des Kaufmännischen Bildungszentrums Zug",
@@ -12812,7 +12812,7 @@
   },
   {
    "slug": "1021-036",
-   "path": "1021-036",
+   "path": "1/1021-036",
    "id": "GS GS 2025/036",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «Weiterentwicklung Brüggli, Gemeinde Zug»",
@@ -12833,7 +12833,7 @@
   },
   {
    "slug": "1021-037",
-   "path": "1021-037",
+   "path": "1/1021-037",
    "id": "GS GS 2025/040",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für die Strassenraumgestaltung und die Entschädigung der Abklassierungen infolge der Umfahrung Cham–Hünenberg (UCH)",
@@ -12854,7 +12854,7 @@
   },
   {
    "slug": "1021-038",
-   "path": "1021-038",
+   "path": "1/1021-038",
    "id": "GS GS 2026/015",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS J, Lorze–Steinhauserstrasse, Gemeinden Baar/Zug»",
@@ -12875,7 +12875,7 @@
   },
   {
    "slug": "1021-039",
-   "path": "1021-039",
+   "path": "1/1021-039",
    "id": "GS GS 2026/020",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Objektkredit für die Planung eines Provisoriums und eines Parkhauses für die Zuger Polizei sowie für den Ersatz eines Salzlagers auf dem Areal Hinterberg, Steinhausen",
@@ -12896,7 +12896,7 @@
   },
   {
    "slug": "1021-040",
-   "path": "1021-040",
+   "path": "1/1021-040",
    "id": "GS GS 2026/029",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für den Bau und den Landerwerb für das Projekt «Reussdammsanierung, Reusshalde–Sinserbrücke, Gemeinde Hünenberg»",
@@ -12917,7 +12917,7 @@
   },
   {
    "slug": "1021-041",
-   "path": "1021-041",
+   "path": "1/1021-041",
    "id": "GS GS 2026/051",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Freigabe eines Objektkredits für das Projekt «KS P, Hinterburgmühle–Edlibach, Gemeinden Neuheim/Menzingen»",
@@ -12938,7 +12938,7 @@
   },
   {
    "slug": "1031-001",
-   "path": "1031-001",
+   "path": "1/1031-001",
    "id": "GS GS 2024/053",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Zusatzkredit für das Projekt «Instandsetzung alte Lorzentobelbrücke, Gemeinden Baar und Menzingen»",
@@ -12959,7 +12959,7 @@
   },
   {
    "slug": "1031-002",
-   "path": "1031-002",
+   "path": "1/1031-002",
    "id": "GS GS 2025/041",
    "eli": null,
    "title": "Kantonsratsbeschluss betreffend Zusatzkredit für das Projekt Radstrecke 29, Unterführung SBB-Brücke Brüggli, Gemeinde Zug",
