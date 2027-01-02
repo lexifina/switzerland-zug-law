@@ -694,11 +694,27 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "153-2-organisationsverordnung-ov",
-    "156-1-ombudsgesetz",
-    "157-1-dsg"
+    "131-7",
+    "151-1-go-rr",
+    "152-34",
+    "153-741-delegationsverfugung-der-baudirektion",
+    "154-11-verantwortlichkeitsgesetz",
+    "154-120",
+    "216-1-eg-or",
+    "223-1-beurkundungsgesetz-beurkg",
+    "421-11-richtlinien-filmforderung",
+    "511-1-polizeikonkordat-zentralschweiz",
+    "612-142",
+    "711-3",
+    "721-11-pbg",
+    "741-2",
+    "751-31",
+    "752-5-a1",
+    "753-16",
+    "851-211-wohnraumforderungsgesetz-wfg",
+    "925-161"
    ],
-   "sha256": "72bc914ed9e0df51e90bba8634cf8a81ab26ff6002435a2298aaaadb4e688821"
+   "sha256": "d992ed1688db98d8965f4a0c9e9ee2254086b8076b4048e533b6f2f8ebe2cb15"
   }
  },
  "schema": 1

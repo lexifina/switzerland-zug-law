@@ -19216,6 +19216,329 @@
      "sha256": "1dfb4707a59eefe59ae534aa5cf3abe5f1e0196dc7812834a8d4f23434f6cbe9"
     }
    ]
+  },
+  {
+   "slug": "131-7",
+   "short": "BGS 131.7",
+   "title": "Richtlinien für die Ausgestaltung der amtlichen Abstimmungserläuterungen",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/131.7",
+   "versions": [
+    {
+     "from": "2008-03-08",
+     "to": "2013-06-14",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/131.7/versions/731",
+     "sha256": "9da9e0fd150bf5d34ae09c571070c5a7e3789bebb95c3c4765541c2803e88de9"
+    },
+    {
+     "from": "2013-06-15",
+     "to": "2026-02-19",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/131.7/versions/1165",
+     "sha256": "1c3870a7f8b5f7648008bd95dd3b7ac8d55eda2ad00e5eae8abd2af644b064ba"
+    },
+    {
+     "from": "2026-02-20",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/131.7",
+     "sha256": "ed33040c2d4496701b65aac183b4bf4e367df5a478bbf03914fbe8ccfefc0bcd"
+    }
+   ]
+  },
+  {
+   "slug": "152-34",
+   "short": "BGS 152.34",
+   "title": "Richtlinien zur Akkreditierung der Medien und Medienschaffenden",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/152.34",
+   "versions": [
+    {
+     "from": "2015-03-01",
+     "to": "2021-01-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/152.34/versions/1410",
+     "sha256": "0118d8ef6be068fa4dbd1bfbc80877619d5c4034199654c6ac2f39022b701712"
+    },
+    {
+     "from": "2021-02-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/152.34",
+     "sha256": "b5dceb2d60d703e41b025ae022a969094bae89b57f514f9454195342026708d5"
+    }
+   ]
+  },
+  {
+   "slug": "153-741-delegationsverfugung-der-baudirektion",
+   "short": "Delegationsverfügung der Baudirektion",
+   "title": "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/153.741",
+   "versions": [
+    {
+     "from": "2003-06-01",
+     "to": "2012-03-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/754",
+     "sha256": "b981527bd28434e36c616e6a04901881fbdd39e5c906b8245b4a4d1adf9ade9a"
+    },
+    {
+     "from": "2012-04-01",
+     "to": "2013-01-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/955",
+     "sha256": "137f783fe98061e081a991a688d0e31d14442b5bfa97c62041c559f6811947dd"
+    },
+    {
+     "from": "2013-02-01",
+     "to": "2014-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1140",
+     "sha256": "e4af217ab1d8d795a2dae74101d6f50e7a7e7c0d99463dc7e579bba63957bbaa"
+    },
+    {
+     "from": "2015-01-01",
+     "to": "2017-02-28",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 10,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1394",
+     "sha256": "20afa08a14d19f3617beb5b284b0b6c7e47c1b2277895082f293bdf605e0318f"
+    },
+    {
+     "from": "2017-03-01",
+     "to": "2018-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 10,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1612",
+     "sha256": "e54b89330d016d99fcf89b3259da59d817946e052c97aeb5a0d0a5f449eb255a"
+    },
+    {
+     "from": "2019-01-01",
+     "to": "2022-04-01",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1852",
+     "sha256": "a0b220d843e278ceda6394e737f0954743758d73bbaebaae6bc489353ab2ebd3"
+    },
+    {
+     "from": "2022-04-02",
+     "to": "2024-03-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2326",
+     "sha256": "801daf07d63c32af0459ea43d070b8cb8a36944d1a9f1041e56f22db30afc6a0"
+    },
+    {
+     "from": "2024-04-01",
+     "to": "2026-07-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/2546",
+     "sha256": "cfa8049e65425d6b6900f8488f9c9622d459b05220a372d65138d64fc2786493"
+    },
+    {
+     "from": "2026-08-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 11,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.741",
+     "sha256": "7c85b719b22ec3acccf821db1e580d0953fdff3a9c0ba76584c534b8dbe9a00b"
+    }
+   ]
+  },
+  {
+   "slug": "154-120",
+   "short": "BGS 154.120",
+   "title": "Weisungen zum Vollzug der Parkplatzverordnung",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/154.120",
+   "versions": [
+    {
+     "from": "2016-01-01",
+     "to": "2024-08-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 18,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/154.120/versions/1525",
+     "sha256": "b76274c0a3512a9b3d000fd0d14e94d8a43d9b54c79d9aa4cd3d136b513b18a0"
+    },
+    {
+     "from": "2024-09-01",
+     "to": "2025-07-10",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 20,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/154.120/versions/2597",
+     "sha256": "a8a26462fbda6ac6ccde193438aad653ed7dd735114ac3597ab1752e88b872c6"
+    },
+    {
+     "from": "2025-07-11",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 20,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/154.120",
+     "sha256": "2c7648b3a3c49ab8134c3c1a8b0b8f9f991f05bfe1e138e05fce7f7580f2d6ac"
+    }
+   ]
+  },
+  {
+   "slug": "421-11-richtlinien-filmforderung",
+   "short": "Richtlinien Filmförderung",
+   "title": "Richtlinien für die Förderung von professionellen audiovisuellen Produktionen (Filmförderung) im Kanton Zug",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/421.11",
+   "versions": [
+    {
+     "from": "2025-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 22,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/421.11",
+     "sha256": "0c3d4cef30b63675a768642c9947c923e278e5e49a75d8f7c2925adb2b14ee2a"
+    }
+   ]
+  },
+  {
+   "slug": "612-142",
+   "short": "BGS 612.142",
+   "title": "Richtlinien zur Beurteilung von Gesuchen im Kultur-, Sozial- und Bildungsbereich sowie in weiteren Bereichen gemäss der Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung) vom 7. April 2020 (BGS 612.14)",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/612.142",
+   "versions": [
+    {
+     "from": "2020-07-25",
+     "to": "2021-01-29",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/612.142/versions/2124",
+     "sha256": "cdd8b139b417cdf04170da6c1c18936c63729d1435cfa61f36da34fa3e6ca008"
+    },
+    {
+     "from": "2021-01-30",
+     "to": "2022-04-08",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/612.142/versions/2212",
+     "sha256": "1fd39697cb7e64bd410e79d175302bce8c617710b1610f2ca319949df479d542"
+    },
+    {
+     "from": "2022-04-09",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 9,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/612.142",
+     "sha256": "ce0251466faeb58605314d28952215bf6b34696429c3498a1f15cc7b17c715c9"
+    }
+   ]
+  },
+  {
+   "slug": "711-3",
+   "short": "BGS 711.3",
+   "title": "Kantonsratsbeschluss betreffend den kantonalen Richtplan",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/711.3",
+   "versions": [
+    {
+     "from": "2004-02-07",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 6,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/711.3",
+     "sha256": "4dbcb8e1f50c7b1044c350a4bb78d61e5cae07b15c5c06b1cd2b5a927641a33f"
+    }
+   ]
+  },
+  {
+   "slug": "741-2",
+   "short": "BGS 741.2",
+   "title": "Konzession an die Aktiengesellschaft «Elektrizitätswerk an der Sihl» in Wädenswil",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/741.2",
+   "versions": [
+    {
+     "from": "1904-12-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/741.2",
+     "sha256": "7ebb03b28b647f87aa3fa12aed295724086f6ef8e59d5e8c67ceaf053a30e2fd"
+    }
+   ]
+  },
+  {
+   "slug": "752-5-a1",
+   "short": "BGS 752.5-A1",
+   "title": "Kantonsratsbeschluss über den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/752.5-A1",
+   "versions": [
+    {
+     "from": "2000-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 4,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/752.5-A1/versions/1561",
+     "sha256": "7b0183080f367a08b477032c33dac9d92ab3af8607bc00abd779bc77e90bcdbf"
+    }
+   ]
+  },
+  {
+   "slug": "753-16",
+   "short": "BGS 753.16",
+   "title": "Kantonsratsbeschluss betreffend Beiträge des Kantons und der Gemeinden an die eidgenössisch konzessionierte Schifffahrt auf den Zuger Seen",
+   "url": "https://bgs.zg.ch/app/de/texts_of_law/753.16",
+   "versions": [
+    {
+     "from": "2012-01-01",
+     "to": "2017-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/753.16/versions/659",
+     "sha256": "b58dc4eb54d4653ac46d18dde05553fc323ca2e2cc1ed3ecac7f43d45abdf329"
+    },
+    {
+     "from": "2018-01-01",
+     "to": "2022-04-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 12,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/753.16/versions/1685",
+     "sha256": "41a5bf4c7d9cf30efda891ece858948f2d3aa8bc7cd03eb0353545c5bf0ccc1d"
+    },
+    {
+     "from": "2022-05-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 13,
+     "source_url": "https://bgs.zg.ch/api/de/texts_of_law/753.16",
+     "sha256": "f808be19140f6e3f079183ea24b3aee09f56ed8e5e8d2e67a8115510d425f9be"
+    }
+   ]
   }
  ]
 }
