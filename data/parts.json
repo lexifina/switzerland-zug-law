@@ -691,6 +691,23 @@
     "413-111"
    ],
    "sha256": "c605fb1a2fb72e674b11274e9f9821fbf1fd73c5801d36c197500b558445c259"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "1021-041",
+    "154-26",
+    "213-713",
+    "413-111",
+    "614-15-krb-eth-ntc",
+    "614-16-krb-kompetenzzentrum-und-strategische-partnerschaft-cybersicherheit",
+    "751-22",
+    "751-223-strassenverkehrssteuerverordnung-svstv",
+    "826-251",
+    "861-422-unterstutzungsrichtlinie",
+    "861-514-reglement-eigenleistung-rege",
+    "944-2"
+   ],
+   "sha256": "d1314de0e7e966a6ec37375db41d51108142bf5ea6d1a936e90b334eb993a91f"
   }
  },
  "schema": 1

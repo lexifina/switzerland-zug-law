@@ -1,6 +1,6 @@
 # Reglement über die Eigenleistungen im Rahmen des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf
 
-Reglement Eigenleistung, RegE · 8 versions, from 2011-01-01 (latest in force: 2025-01-01) · <https://bgs.zg.ch/app/de/texts_of_law/861.514>
+Reglement Eigenleistung, RegE · 9 versions, from 2011-01-01 (latest in force: 2027-01-01) · <https://bgs.zg.ch/app/de/texts_of_law/861.514>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -8,7 +8,7 @@ Reglement Eigenleistung, RegE · 8 versions, from 2011-01-01 (latest in force: 2
 | § 1a | [art-001a.md](art-001a.md) | 2 | 2024-01-01 |
 | § 2 | [art-002.md](art-002.md) | 1 | 2013-01-01 |
 | § 3 | [art-003.md](art-003.md) | 2 | 2023-01-01 |
-| § 4 | [art-004.md](art-004.md) | 6 | 2025-01-01 |
+| § 4 | [art-004.md](art-004.md) | 7 | 2027-01-01 |
 | § 5 | [art-005.md](art-005.md) | 1 | 2013-01-01 |
 | § 6 | [art-006.md](art-006.md) | 2 | 2019-01-01 |
 | § 7 | [art-007.md](art-007.md) | 1 | 2019-01-01 |
