@@ -8,7 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Zug: Systematische Sammlung (bgs.zg.ch) · `switzerland/zug/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-10 00:49 UTC**.
-- Nicht veröffentlicht: 0 (—); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 16:38 UTC**.
+- Vorschriften hier: 630; aktuell gegenüber der Quelle: 621; an der Quelle geändert seit der Fassung hier: 9; nicht mehr an der Quelle: 0.
+- Nicht veröffentlicht: 9 (von einer Prüfung zurückgehalten: 9); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).

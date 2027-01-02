@@ -8,7 +8,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Zug: systematic collection (bgs.zg.ch) · `switzerland/zug/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-10 00:49 UTC**.
-- Not published: 0 (—); with no reason: 0.
+- The official source last read and every act held here checked against it: **2027-01-02 16:38 UTC**.
+- Acts held here: 630; current at the source: 621; changed at the source since the version held here: 9; no longer at the source: 0.
+- Not published: 9 (held by a check: 9); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).

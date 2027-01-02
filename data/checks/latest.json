@@ -1,35 +1,68 @@
 {
- "generated": "2027-01-02T15:19:09Z",
+ "generated": "2027-01-02T16:38:52Z",
  "latest": {
   "lexwork-zug|switzerland/zug/acts": {
-   "attempt": 8,
+   "attempt": 1,
    "audit": null,
-   "census": {},
-   "check_id": "ch-lexwork-zug-20270102T150739Z",
-   "commits": null,
+   "census": {
+    "checked": 630,
+    "current": 621,
+    "gone": 0,
+    "held": 630,
+    "pending": 9,
+    "source_in_scope": 691
+   },
+   "check_id": "ch-lexwork-zug-20270102T163639Z",
+   "commits": {
+    "count": 28,
+    "from": "2e6c4e271ee7dd1453c523d083f102e01456df5b",
+    "to": "c8349d7a99690b8a10a9d3f3dfe1568eea02504a"
+   },
    "corpus": "switzerland/zug/acts",
-   "error": "RuntimeError: switzerland-zug-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2027-01-02T15:07:43Z",
+   "error": null,
+   "finished": "2027-01-02T16:38:52Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "failed",
+   "gap": 9,
+   "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "131-7",
+     "152-34",
+     "153-741-delegationsverfugung-der-baudirektion",
+     "154-120",
+     "421-11-richtlinien-filmforderung",
+     "612-142",
+     "711-3",
+     "741-2",
+     "752-5-a1",
+     "753-16"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 0,
-   "runner": "lawwatch switzerland (08a05acd17)",
+   "requests": 65,
+   "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "131-7",
+     "152-34",
+     "153-741-delegationsverfugung-der-baudirektion",
+     "154-120",
+     "421-11-richtlinien-filmforderung",
+     "612-142",
+     "711-3",
+     "741-2",
+     "752-5-a1",
+     "753-16"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "691 acts in force (bgs.zg.ch)",
    "source": "lexwork-zug",
-   "started": "2027-01-02T15:07:39Z",
+   "started": "2027-01-02T16:36:39Z",
    "unexplained": 0,
    "verify": null
   }
