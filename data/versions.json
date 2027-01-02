@@ -576,7 +576,7 @@
      "to": null,
      "status": "in force",
      "text_as_of": null,
-     "units": 21,
+     "units": 22,
      "source_url": "https://bgs.zg.ch/api/de/texts_of_law/156.1",
      "sha256": "ba3794beffae89f5cb2de105f647c204f9f6310564c44e1b16d785c4c940568b"
     }
@@ -620,7 +620,7 @@
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 48,
+     "units": 49,
      "source_url": "https://bgs.zg.ch/api/de/texts_of_law/157.1",
      "sha256": "748b4d4fd1d8e769e83df5c50a6eb9ff8c245cad3219c8a8659b6c992b2d89c7"
     }
@@ -4440,7 +4440,7 @@
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 11,
+     "units": 12,
      "source_url": "https://bgs.zg.ch/api/de/texts_of_law/153.2",
      "sha256": "67e25163bafd24af2bc02d125cd272bae5d69b3d46292e4c514fc19dbc740a06"
     }

@@ -14,14 +14,15 @@ Ombudsgesetz · 3 versions, from 2010-08-04 (latest in force: 2026-11-06) · <ht
 | § 8 | [art-008.md](art-008.md) | 0 |  |
 | § 9 | [art-009.md](art-009.md) | 0 |  |
 | § 10 | [art-010.md](art-010.md) | 0 |  |
-| § 11 | [art-011.md](art-011.md) | 1 | 2026-11-06 |
+| § 11 | [art-011.md](art-011.md) | 0 |  |
 | § 12 | [art-012.md](art-012.md) | 1 | 2014-05-03 |
 | § 13 | [art-013.md](art-013.md) | 0 |  |
 | § 14 | [art-014.md](art-014.md) | 0 |  |
 | § 15 | [art-015.md](art-015.md) | 0 |  |
 | § 16 | [art-016.md](art-016.md) | 1 | 2014-05-03 |
-| § 17 | [art-017.md](art-017.md) | 1 | 2026-11-06 |
+| § 17 | [art-017.md](art-017.md) | 0 |  |
 | § 18 | [art-018.md](art-018.md) | 2 | 2026-11-06 |
 | § 19 | [art-019.md](art-019.md) | 1 | 2026-11-06 |
 | § 20 | [art-020.md](art-020.md) | 1 | 2026-11-06 |
+| Gliederung | [gliederung.md](gliederung.md) | 0 |  |
 | Titel und Ingress | [ingress.md](ingress.md) | 1 | 2026-11-06 |
