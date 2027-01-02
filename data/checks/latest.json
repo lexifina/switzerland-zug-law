@@ -1,68 +1,42 @@
 {
- "generated": "2027-01-02T16:38:52Z",
+ "generated": "2027-01-02T16:57:27Z",
  "latest": {
   "lexwork-zug|switzerland/zug/acts": {
    "attempt": 1,
    "audit": null,
    "census": {
     "checked": 630,
-    "current": 621,
+    "current": 620,
     "gone": 0,
     "held": 630,
-    "pending": 9,
+    "pending": 10,
     "source_in_scope": 691
    },
-   "check_id": "ch-lexwork-zug-20270102T163639Z",
-   "commits": {
-    "count": 28,
-    "from": "2e6c4e271ee7dd1453c523d083f102e01456df5b",
-    "to": "c8349d7a99690b8a10a9d3f3dfe1568eea02504a"
-   },
+   "check_id": "ch-lexwork-zug-20270102T165630Z",
+   "commits": null,
    "corpus": "switzerland/zug/acts",
    "error": null,
-   "finished": "2027-01-02T16:38:52Z",
+   "finished": "2027-01-02T16:57:27Z",
    "flags": [],
-   "gap": 9,
+   "gap": 10,
    "note": "every act's current version id in the collection's full index, against the ids of the versions compared word for word here; acts whose id changed are read whole",
-   "outcome": "changed",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "131-7",
-     "152-34",
-     "153-741-delegationsverfugung-der-baudirektion",
-     "154-120",
-     "421-11-richtlinien-filmforderung",
-     "612-142",
-     "711-3",
-     "741-2",
-     "752-5-a1",
-     "753-16"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 65,
+   "requests": 35,
    "runner": "law updater",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "131-7",
-     "152-34",
-     "153-741-delegationsverfugung-der-baudirektion",
-     "154-120",
-     "421-11-richtlinien-filmforderung",
-     "612-142",
-     "711-3",
-     "741-2",
-     "752-5-a1",
-     "753-16"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "691 acts in force (bgs.zg.ch)",
    "source": "lexwork-zug",
-   "started": "2027-01-02T16:36:39Z",
+   "started": "2027-01-02T16:56:30Z",
    "unexplained": 0,
    "verify": null
   }

@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Zug only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 16:38 UTC, Zug: systematic collection (bgs.zg.ch): 65 addresses read; 10 added, 0 changed, 0 removed; changes found; 9 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 16:57 UTC, Zug: systematic collection (bgs.zg.ch): 35 addresses read; 0 added, 0 changed, 0 removed; no change; 10 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Zug: systematic collection (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | daily | 2027-01-02 16:38 UTC | changes found | watched |
+| [Zug: systematic collection (bgs.zg.ch)](https://bgs.zg.ch/) | `<act>/` | daily | 2027-01-02 16:57 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:56](checks/2027-01.md#ch-lexwork-zug-20270102t165630z) | lexwork-zug | 35 | 0 | 0 | 0 | 10 (0) | no change | — |
 | [2027-01-02 16:36](checks/2027-01.md#ch-lexwork-zug-20270102t163639z) | lexwork-zug | 65 | 10 | 0 | 0 | 9 (0) | changes found | [28](https://github.com/lexifina/switzerland-zug-law/compare/2e6c4e271ee7...c8349d7a9969) |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-zug-20270102t150739z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-zug-20270102t140806z) | lexwork-zug | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
